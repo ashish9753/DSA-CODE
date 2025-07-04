@@ -11,16 +11,16 @@ class Solution {
         return true;
     }
 
-    void backtrack(int start, String s, List<String> path, List<List<String>> res) {
+    void fun(int start, String s, List<String> path, List<List<String>> res) {
         if (start == s.length()) {
             res.add(new ArrayList<>(path));
             return;
         }
 
-        for (int end = start; end < s.length(); end++) {
-            if (pal(s, start, end)) {
-                path.add(s.substring(start, end + 1));
-                backtrack(end + 1, s, path, res);
+        for (int i = start; i < s.length(); i++) {
+            if (pal(s, start, i)) {
+                path.add(s.substring(start, i + 1));
+                fun(i + 1, s, path, res);
                 path.remove(path.size() - 1); // backtrack
             }
         }
@@ -28,7 +28,8 @@ class Solution {
 
     public List<List<String>> partition(String s) {
         List<List<String>> res = new ArrayList<>();
-        backtrack(0, s, new ArrayList<>(), res);
+        List<String> temp = new ArrayList<>();
+        fun(0, s, temp, res);
         return res;
     }
 }
