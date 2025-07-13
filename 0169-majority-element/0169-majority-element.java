@@ -2,16 +2,16 @@ class Solution {
     public int majorityElement(int[] nums) {
         int count = 0;
         int max = nums[0];
-        for(int i=0; i<nums.length; i++){
-            if(max == nums[i]){
+        for(int num: nums){
+            if(max == num){
                 count++;
             }
-            else if(max != nums[i]){
+            else if(max != num){
                 count--;
             }
             if(count == 0){
-                max = nums[i];
-                count = 1;
+                max = num;
+                count++;
             }
         }
         return max;
