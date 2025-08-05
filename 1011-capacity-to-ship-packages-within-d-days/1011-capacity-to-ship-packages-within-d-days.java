@@ -23,7 +23,6 @@ class Solution {
         while (lo <= hi) {
             int mid = lo + (hi - lo) / 2;
             if (fun(weights, days, mid)) {
-                ans = mid;
                 hi = mid - 1;
             } else {
                 lo = mid + 1;
