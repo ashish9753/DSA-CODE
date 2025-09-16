@@ -2,6 +2,7 @@ class Solution {
     static void helper(int[] arr, int target,int idx, List<List<Integer>> result, List<Integer> temp){
         if(target == 0){
             result.add(new ArrayList<>(temp));
+            return;
         }
         for (int i = idx; i < arr.length; i++) {
             // skip duplicates
