@@ -14,16 +14,14 @@
  * }
  */
 class Solution {
-    private int diameter = 0; // class-level variable to hold the max diameter
-
-    private int helper(TreeNode node) {
-        if (node == null) return 0;
-        int left = helper(node.left);
-        int right = helper(node.right);
-        diameter = Math.max(diameter, left + right); // update diameter
-        return 1 + Math.max(left, right); // return height
+    public int diameter = 0;
+    public int helper(TreeNode root){
+        if(root == null) return 0;
+        int lh = helper(root.left);
+        int rh = helper(root.right);
+        diameter = Math.max(diameter, lh+rh);
+        return 1+ Math.max(lh, rh);
     }
-
     public int diameterOfBinaryTree(TreeNode root) {
         helper(root);
         return diameter;
