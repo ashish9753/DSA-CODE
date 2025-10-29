@@ -1,23 +1,13 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        int i = 0;
-        while (i < nums.length) {
-            int ci = nums[i];
-            if (ci < nums.length && nums[i] != nums[ci]) {
-                int temp = nums[i];
-                nums[i] = nums[ci];
-                nums[ci] = temp;
-            } else {
-                i++;
-            }
+        int xor1 = 0;
+        for(int i = 0 ; i<=nums.length; i++){
+            xor1 = xor1^i;   
         }
-
-        for (int j = 0; j < nums.length; j++) {
-            if (nums[j] != j) {
-                return j;
-            }
+        int xor2 = 0;
+        for(int i: nums){
+            xor2 = xor2^i;
         }
-
-        return nums.length;
+        return xor1^xor2;
     }
 }
