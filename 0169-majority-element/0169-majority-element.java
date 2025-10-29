@@ -1,19 +1,19 @@
 class Solution {
     public int majorityElement(int[] nums) {
+        int majority = nums[0];
         int count = 0;
-        int max = nums[0];
-        for(int num: nums){
-            if(max == num){
+        for(int i= 0; i<nums.length; i++){
+            if(nums[i] == majority){
                 count++;
             }
-            else if(max != num){
+            else{
                 count--;
             }
             if(count == 0){
-                max = num;
-                count++;
+                majority = nums[i];
+                count = 1;
             }
         }
-        return max;
+        return majority;
     }
 }
