@@ -1,13 +1,13 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        int xor1 = 0;
-        for(int i = 0 ; i<=nums.length; i++){
-            xor1 = xor1^i;   
-        }
-        int xor2 = 0;
+        int n = nums.length;
+        //sum without missing
+        int sum1 = (n * (n+1))/2;
+        int sum2 = 0;
+        //sum prest element in array;
         for(int i: nums){
-            xor2 = xor2^i;
+            sum2 += i;
         }
-        return xor1^xor2;
+        return sum1-sum2;
     }
 }
