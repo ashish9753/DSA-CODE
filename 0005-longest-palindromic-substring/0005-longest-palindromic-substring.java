@@ -7,6 +7,8 @@ class Solution {
             int lo = i;
             int hi = i;
 
+
+            //Odd Length
             while(s.charAt(lo) == s.charAt(hi)){
                 lo--;
                 hi++;
@@ -18,6 +20,8 @@ class Solution {
                 LPS = palindrom;
             }
 
+
+            //even length;
             lo = i-1;
             hi = i;
 
