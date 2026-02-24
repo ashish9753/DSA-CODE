@@ -10,45 +10,32 @@
  */
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
+        ListNode dummy = new ListNode(-1);
+        ListNode temp = dummy;
         int carry = 0;
-        ListNode temp1 = l1;
-        ListNode temp2 = l2;
-        ListNode dummy = new ListNode();
-        ListNode d = dummy;
-        while(temp1 != null && temp2 != null){
-            int sum = carry;
-            sum += temp1.val+temp2.val;
-            ListNode newNode = new ListNode(sum%10);
-            dummy.next = newNode;
-            carry = sum/10;
-            temp1 = temp1.next;
-            temp2 = temp2.next;
-            dummy = dummy.next;
-        }
-        while(temp1 != null){
-            int sum = carry;
-            sum += temp1.val;
-            ListNode newNode = new ListNode(sum%10);
-            dummy.next = newNode;
-            carry = sum/10;
-            temp1 = temp1.next;
-            dummy = dummy.next;
 
-        }
-        while(temp2 != null){
+        while(l1 != null || l2 != null){
             int sum = carry;
-            sum += temp2.val;
-            ListNode newNode = new ListNode(sum%10);
-            dummy.next = newNode;
-            carry = sum/10;
-            temp2 = temp2.next;
-            dummy = dummy.next;
-        }
-        if(carry > 0){
-            ListNode newNode = new ListNode(carry);
-            dummy.next = newNode;
+
+            if(l1 != null){
+                sum += l1.val;
+                l1 = l1.next;
+            }
+
+            if(l2 != null){
+                sum += l2.val;
+                l2 = l2.next;
+            }
+
+            temp.next = new ListNode(sum % 10);
+            carry = sum / 10;
+            temp = temp.next;
         }
 
-        return d.next;
+        if(carry != 0){
+            temp.next = new ListNode(carry);
+        }
+
+        return dummy.next; 
     }
 }
