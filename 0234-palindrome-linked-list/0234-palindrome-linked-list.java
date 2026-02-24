@@ -9,31 +9,31 @@
  * }
  */
 class Solution {
-    static ListNode ReverseList(ListNode head) {
+    public ListNode reverse(ListNode head){
+        if(head == null || head.next == null) return head;
+
         ListNode curr = head;
         ListNode prev = null;
         while(curr != null){
-            ListNode next1 = curr.next;
+            ListNode next = curr.next;
             curr.next = prev;
             prev = curr;
-            curr = next1;
+            curr = next;
         }
         return prev;
     }
-
     public boolean isPalindrome(ListNode head) {
         ListNode slow = head;
         ListNode fast = head;
-        while (fast.next != null && fast.next.next != null) {
+        while(fast.next != null && fast.next.next != null){
             slow = slow.next;
             fast = fast.next.next;
         }
-        ListNode newHead = ReverseList(slow.next);
-
+        ListNode newNode = reverse(slow.next);
         ListNode first = head;
-        ListNode sec = newHead;
-        while (sec != null) {
-            if (first.val != sec.val) return false;
+        ListNode sec = newNode;
+        while(sec !=  null){
+            if(first.val != sec.val) return false;
             first = first.next;
             sec = sec.next;
         }
