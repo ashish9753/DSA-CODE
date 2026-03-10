@@ -1,13 +1,12 @@
 class Solution {
+    public void reverse(char[] s, int lo, int hi){
+        if(lo >= hi) return;
+        char temp = s[lo];
+        s[lo] = s[hi];
+        s[hi] = temp;
+        reverse(s, lo+1, hi-1);
+    }
     public void reverseString(char[] s) {
-        int lo = 0;
-        int hi = s.length-1;
-        while(lo < hi){
-            char temp = s[lo];
-            s[lo] = s[hi];
-            s[hi] = temp;
-            lo++;
-            hi--;
-        }
+        reverse(s, 0, s.length-1);
     }
 }
