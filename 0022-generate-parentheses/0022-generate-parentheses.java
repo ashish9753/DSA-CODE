@@ -1,22 +1,21 @@
 class Solution {
-    void fun(int o, int c, int n,String s, List<String> temp){
-        if (s.length() == 2 * n) {
-            temp.add(s); // Add the valid combination
+    public void helper(int n,String s, int open, int close, List<String> result){
+        if(s.length() == n*2){
+            result.add(s);
             return;
         }
-        if(o <n){
-            fun(o+1, c, n , s+"(", temp);
+        if(open < n){
+            helper(n, s+"(", open+1, close, result);
         }
-        if(o>c){
-            fun(o, c+1,n, s+")", temp);
+        if(close < open){
+            helper(n, s+")", open, close+1, result);
         }
     }
     public List<String> generateParenthesis(int n) {
-        int o = 0;
-        int c = 0;
-        List<String> temp = new ArrayList<>();
-        fun(o, c, n,"", temp);
-        return temp;
-
+        int open = 0;
+        int close = 0;
+        List<String> result = new ArrayList<>();
+        helper(n, "", open, close, result);
+        return result;
     }
 }
