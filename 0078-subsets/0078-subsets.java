@@ -10,6 +10,7 @@ class Solution {
         helper(arr, idx+1, result, temp);
     }
     public List<List<Integer>> subsets(int[] nums) {
+        Arrays.sort(nums);  
         List<List<Integer>> result = new ArrayList<>();
         List<Integer> temp = new ArrayList<>();
         helper(nums, 0, result, temp);
