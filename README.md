@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -46,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -55,4 +57,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/ashish9753/DSA-CODE/tree/main/0078-subsets/) | Medium |
+| [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
