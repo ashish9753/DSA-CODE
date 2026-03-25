@@ -1,6 +1,9 @@
 class Solution {
     public String removeKdigits(String num, int k) {
         Stack<Character> st = new Stack<>();
+        
+        int len = num.length();
+        if(len==k) return "0";
 
         for (char ch : num.toCharArray()) {
             while (!st.isEmpty() && k > 0 && st.peek() > ch) {
@@ -21,10 +24,10 @@ class Solution {
             sb.append(ch);
         }
         // remove leading zeros
-        while (sb.length() > 1 && sb.charAt(0) == '0') {
+        while(sb.length() > 1 && sb.charAt(0)== '0') {
             sb.deleteCharAt(0);
         }
-        if(sb.length() == 0) return "0";
+
         return sb.toString();
     }
 }
