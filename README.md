@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0001-two-sum/) | Easy |
+| [0031-next-permutation](https://github.com/ashish9753/DSA-CODE/tree/main/0031-next-permutation/) | Medium |
 | [0039-combination-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/ashish9753/DSA-CODE/tree/main/0051-n-queens/) | Hard |
@@ -35,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0031-next-permutation](https://github.com/ashish9753/DSA-CODE/tree/main/0031-next-permutation/) | Medium |
 | [0344-reverse-string](https://github.com/ashish9753/DSA-CODE/tree/main/0344-reverse-string/) | Easy |
 ## String
 | Problem Name | Difficulty |
