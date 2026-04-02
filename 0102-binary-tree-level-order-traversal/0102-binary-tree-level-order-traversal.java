@@ -23,7 +23,7 @@ class Solution {
         while(!q.isEmpty()){
             int n = q.size();
             List<Integer> list = new ArrayList<>();
-            for(int i = 0; i<n; i++){
+            for(int i=0; i<n; i++){
                 if(q.peek().left != null) q.offer(q.peek().left);
                 if(q.peek().right != null) q.offer(q.peek().right);
                 list.add(q.poll().val);
@@ -32,5 +32,4 @@ class Solution {
         }
         return result;
     }
-
 }
