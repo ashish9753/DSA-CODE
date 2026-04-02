@@ -14,24 +14,10 @@
  * }
  */
 class Solution {
-    static class Result {
-        int max = 0;
-    }
-
-    static void helper(TreeNode node, int depth, Result result) {
-        if (node == null) return;
-
-        if (node.left == null && node.right == null) {
-            result.max = Math.max(result.max, depth);
-        }
-
-        helper(node.left, depth + 1, result);
-        helper(node.right, depth + 1, result);
-    }
-
     public int maxDepth(TreeNode root) {
-        Result result = new Result();
-        helper(root, 1, result);
-        return result.max;
+        if(root == null) return 0;
+        int lh = maxDepth(root.left);
+        int rh = maxDepth(root.right);
+        return 1+Math.max(lh, rh);
     }
 }
