@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0056-merge-intervals](https://github.com/ashish9753/DSA-CODE/tree/main/0056-merge-intervals/) | Medium |
 | [0078-subsets](https://github.com/ashish9753/DSA-CODE/tree/main/0078-subsets/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
+| [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/ashish9753/DSA-CODE/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -81,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/ashish9753/DSA-CODE/tree/main/0191-number-of-1-bits/) | Easy |
+| [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -124,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/ashish9753/DSA-CODE/tree/main/0222-count-complete-tree-nodes/) | Easy |
+| [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -169,4 +172,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/ashish9753/DSA-CODE/tree/main/0054-spiral-matrix/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/ashish9753/DSA-CODE/tree/main/2643-row-with-maximum-ones/) | Easy |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
