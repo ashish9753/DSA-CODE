@@ -14,22 +14,22 @@
  * }
  */
 class Solution {
-    static void helpher(TreeNode node, List<String>result, String s){
-        if(node == null) return;
+    void helper(TreeNode root, List<String> result, String s){
+        if(root == null) return;
         if(!s.isEmpty()){
-            s += "->";
+            s = s+"->";
         }
-        s = s+node.val;
-        if(node.left == null && node.right == null){
+        s = s+root.val;
+        if(root.left == null && root.right == null){
             result.add(s);
         }
-        helpher(node.left, result, s);
-        helpher(node.right, result, s);
+        helper(root.left, result, s);
+        helper(root.right, result, s);
     }
     public List<String> binaryTreePaths(TreeNode root) {
         List<String> result = new ArrayList<>();
         String s = "";
-        helpher(root, result, s);
+        helper(root, result, s);
         return result;
     }
 }
