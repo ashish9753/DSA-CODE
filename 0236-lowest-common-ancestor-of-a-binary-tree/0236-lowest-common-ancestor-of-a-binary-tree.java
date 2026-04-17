@@ -8,13 +8,15 @@
  * }
  */
 class Solution {
-    public TreeNode lowestCommonAncestor(TreeNode root, TreeNode m, TreeNode n) {
-        if(root == null) return null;
-        if(root == m || root == n) return root; 
-        TreeNode left = lowestCommonAncestor(root.left, m, n);
-        TreeNode right = lowestCommonAncestor(root.right, m,n);
-        if(left != null && right != null) return root;
-        if (left!= null) return left;
-        else return right;
+    public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
+        if(root == null) return root;
+
+        if(root == p || root == q) return root;
+        TreeNode lLCA = lowestCommonAncestor(root.left, p, q);
+        TreeNode rLCA = lowestCommonAncestor(root.right, p, q);
+
+        if(lLCA != null && rLCA != null) return root;
+        else if(lLCA != null) return lLCA;
+        else return rLCA;
     }
 }
