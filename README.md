@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/ashish9753/DSA-CODE/tree/main/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/ashish9753/DSA-CODE/tree/main/0056-merge-intervals/) | Medium |
 | [0078-subsets](https://github.com/ashish9753/DSA-CODE/tree/main/0078-subsets/) | Medium |
+| [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
 | [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
@@ -195,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0110-balanced-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/ashish9753/DSA-CODE/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0257-binary-tree-paths/) | Easy |
@@ -210,6 +212,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/ashish9753/DSA-CODE/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -224,6 +227,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/ashish9753/DSA-CODE/tree/main/0054-spiral-matrix/) | Medium |
+| [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/ashish9753/DSA-CODE/tree/main/2643-row-with-maximum-ones/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
@@ -250,4 +254,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashish9753/DSA-CODE/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/ashish9753/DSA-CODE/tree/main/0904-fruit-into-baskets/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
