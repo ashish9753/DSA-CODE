@@ -163,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashish9753/DSA-CODE/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
@@ -185,6 +186,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashish9753/DSA-CODE/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
@@ -205,6 +207,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0733-flood-fill](https://github.com/ashish9753/DSA-CODE/tree/main/0733-flood-fill/) | Easy |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashish9753/DSA-CODE/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 ## Breadth-First Search
@@ -218,6 +221,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0199-binary-tree-right-side-view](https://github.com/ashish9753/DSA-CODE/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0733-flood-fill](https://github.com/ashish9753/DSA-CODE/tree/main/0733-flood-fill/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
