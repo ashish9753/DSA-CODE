@@ -14,7 +14,7 @@
  * }
  */
 class Solution {
-    public int count =  0;
+    int count = 0;
     public void helper(TreeNode root){
         if(root == null) return;
         count += 1;
