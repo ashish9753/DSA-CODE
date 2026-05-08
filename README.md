@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0994-rotting-oranges](https://github.com/ashish9753/DSA-CODE/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ashish9753/DSA-CODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1861-rotating-the-box](https://github.com/ashish9753/DSA-CODE/tree/main/1861-rotating-the-box/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/ashish9753/DSA-CODE/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [3660-jump-game-ix](https://github.com/ashish9753/DSA-CODE/tree/main/3660-jump-game-ix/) | Medium |
@@ -157,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/ashish9753/DSA-CODE/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ashish9753/DSA-CODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -296,6 +298,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashish9753/DSA-CODE/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/ashish9753/DSA-CODE/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ashish9753/DSA-CODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
