@@ -10,7 +10,7 @@ class Solution {
             if(map.size() > 2){
                 int minIdx = Collections.min(map.values());
                 map.remove(fruits[minIdx]);
-                left++;
+                left = minIdx+1;
             }
             maxFruit = Math.max(maxFruit, (right-left)+1);
         }
