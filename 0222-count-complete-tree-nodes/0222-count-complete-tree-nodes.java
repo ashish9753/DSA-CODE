@@ -14,15 +14,16 @@
  * }
  */
 class Solution {
-    int count = 0;
-    public void helper(TreeNode root){
+    public int count = 0;
+    public void DFS(TreeNode root){
         if(root == null) return;
         count += 1;
-        helper(root.left);
-        helper(root.right);
+        DFS(root.left);
+        DFS(root.right);
+
     }
     public int countNodes(TreeNode root) {
-        helper(root);
+        DFS(root);
         return count;
     }
 }
