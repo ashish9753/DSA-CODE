@@ -1,4 +1,6 @@
 class Solution {
+    //this is memoization and for tabulation go on GFG. 
+
     public int helper(int[] nums, int i, int n, int[] DP){
         if(i >= n) return 0;
         if(DP[i] != -1) return DP[i];
