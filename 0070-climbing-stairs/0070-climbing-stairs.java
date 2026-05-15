@@ -1,16 +1,19 @@
 class Solution {
-    public int climbStairs(int n) {
-        if (n == 0) return 0;
-        if (n == 1) return 1;
-
-        List<Integer> result = new ArrayList<>();
-        result.add(1);
-        result.add(1);
-
-        for (int i = 2; i <= n; i++) {
-            result.add(result.get(i - 1) + result.get(i - 2));
+    public int helper(int n, int[] DP){
+        if(n < 0) return 0;
+        if(n == 0) return 1;
+        if(DP[n] != -1){
+            return DP[n];
         }
+        int one_step = helper(n-1, DP);
+        int two_step = helper(n-2, DP);
 
-        return result.get(n);
+        return DP[n] =  one_step + two_step;
+    }
+    public int climbStairs(int n) {
+        int[] DP = new int[n+1];
+        Arrays.fill(DP, -1);
+
+        return helper(n, DP);
     }
 }
