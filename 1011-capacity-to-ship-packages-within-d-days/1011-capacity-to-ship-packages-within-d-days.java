@@ -1,5 +1,5 @@
 class Solution {
-    static boolean fun(int[] w, int d, int mid) {
+     static boolean isPosible(int mid, int[] w, int d) {
         int days = 1;
         int load = 0;
         for (int i = 0; i < w.length; i++) {
@@ -12,7 +12,6 @@ class Solution {
         }
         return days <= d;
     }
-
     public int shipWithinDays(int[] weights, int days) {
         int lo = 0, hi = 0;
         for (int w : weights) {
@@ -20,12 +19,13 @@ class Solution {
             hi += w;
         }
 
-        while (lo <= hi) {
+        while(lo <= hi){
             int mid = lo + (hi - lo) / 2;
-            if (fun(weights, days, mid)) {
-                hi = mid - 1;
-            } else {
-                lo = mid + 1;
+            if(isPosible(mid, weights, days)){
+                hi = mid-1;
+            }
+            else{
+                lo = mid+1;
             }
         }
         return lo;
