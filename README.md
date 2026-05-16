@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0994-rotting-oranges](https://github.com/ashish9753/DSA-CODE/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashish9753/DSA-CODE/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ashish9753/DSA-CODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -203,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0222-count-complete-tree-nodes](https://github.com/ashish9753/DSA-CODE/tree/main/0222-count-complete-tree-nodes/) | Easy |
 | [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashish9753/DSA-CODE/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
