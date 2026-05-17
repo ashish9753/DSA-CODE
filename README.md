@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/ashish9753/DSA-CODE/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0733-flood-fill](https://github.com/ashish9753/DSA-CODE/tree/main/0733-flood-fill/) | Easy |
 | [0735-asteroid-collision](https://github.com/ashish9753/DSA-CODE/tree/main/0735-asteroid-collision/) | Medium |
+| [0746-min-cost-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/ashish9753/DSA-CODE/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashish9753/DSA-CODE/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -118,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/ashish9753/DSA-CODE/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
+| [0746-min-cost-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0788-rotated-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0788-rotated-digits/) | Medium |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/ashish9753/DSA-CODE/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
 | [3660-jump-game-ix](https://github.com/ashish9753/DSA-CODE/tree/main/3660-jump-game-ix/) | Medium |
