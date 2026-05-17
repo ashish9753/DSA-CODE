@@ -1,17 +1,14 @@
 class Solution {
-    //this is memoization and for tabulation go on GFG. 
-
-    public int helper(int[] nums, int i, int n, int[] DP){
-        if(i >= n) return 0;
-        if(DP[i] != -1) return DP[i];
-
-        int steal = nums[i] + helper(nums, i+2, n, DP);
-        int skip = helper(nums, i +1, n, DP);
-        return DP[i] = Math.max(steal, skip);
+    public int helper(int[] nums, int idx, int[] DP) {
+        if(idx >= nums.length) return 0;
+        if(DP[idx] != -1) return DP[idx];
+        int take = nums[idx] + helper(nums, idx+2, DP);
+        int nottake = helper(nums, idx+1, DP);
+        return DP[idx] = Math.max(take, nottake);
     }
     public int rob(int[] nums) {
         int[] DP = new int[nums.length];
         Arrays.fill(DP, -1);
-        return helper(nums, 0, nums.length, DP);
+        return helper(nums, 0, DP);
     }
 }
