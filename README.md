@@ -110,6 +110,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/ashish9753/DSA-CODE/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/ashish9753/DSA-CODE/tree/main/0050-powx-n/) | Medium |
+| [0062-unique-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
@@ -120,6 +121,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/0022-generate-parentheses/) | Medium |
+| [0062-unique-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/ashish9753/DSA-CODE/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
@@ -390,4 +392,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/ashish9753/DSA-CODE/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0210-course-schedule-ii/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
