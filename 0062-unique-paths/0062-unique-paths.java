@@ -1,17 +1,17 @@
 class Solution {
+    public int helper(int m, int n, int[][] DP){
+        if(m == 0 && n == 0) return 1;
+        if(m < 0 || n < 0) return 0;
+        if(DP[m][n] != -1) return DP[m][n];
+        return DP[m][n] = (helper(m -1, n, DP) + helper(m, n-1, DP));
+    }
     public int uniquePaths(int m, int n) {
-        int[][] dp = new int[m][n];
-        for (int i = 0; i < m; i++) {
-            dp[i][0] = 1;
+        int[][] DP = new int[m][n];
+        
+        for (int[] row : DP) {
+            Arrays.fill(row, -1);
         }
-        for (int j = 0; j < n; j++) {
-            dp[0][j] = 1;
-        }
-        for(int i=1; i<m; i++){
-            for(int j=1; j<n; j++){
-                dp[i][j] = dp[i-1][j] + dp[i][j-1];
-            }
-        }
-        return dp[m-1][n-1];
+
+        return helper(m-1 , n-1, DP);
     }
 }
