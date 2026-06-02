@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
+| [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
 | [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -127,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
 | [0279-perfect-squares](https://github.com/ashish9753/DSA-CODE/tree/main/0279-perfect-squares/) | Medium |
+| [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
 | [0788-rotated-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0788-rotated-digits/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -141,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/ashish9753/DSA-CODE/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
 | [0279-perfect-squares](https://github.com/ashish9753/DSA-CODE/tree/main/0279-perfect-squares/) | Medium |
+| [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0788-rotated-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0788-rotated-digits/) | Medium |
