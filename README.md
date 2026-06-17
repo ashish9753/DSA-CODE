@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
 | [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
+| [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -103,6 +104,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0031-next-permutation](https://github.com/ashish9753/DSA-CODE/tree/main/0031-next-permutation/) | Medium |
 | [0061-rotate-list](https://github.com/ashish9753/DSA-CODE/tree/main/0061-rotate-list/) | Medium |
 | [0344-reverse-string](https://github.com/ashish9753/DSA-CODE/tree/main/0344-reverse-string/) | Easy |
+| [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1861-rotating-the-box](https://github.com/ashish9753/DSA-CODE/tree/main/1861-rotating-the-box/) | Medium |
 ## String
@@ -212,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0402-remove-k-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0402-remove-k-digits/) | Medium |
+| [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [2126-destroying-asteroids](https://github.com/ashish9753/DSA-CODE/tree/main/2126-destroying-asteroids/) | Medium |
 ## Design
@@ -223,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/ashish9753/DSA-CODE/tree/main/0056-merge-intervals/) | Medium |
 | [0242-valid-anagram](https://github.com/ashish9753/DSA-CODE/tree/main/0242-valid-anagram/) | Easy |
+| [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashish9753/DSA-CODE/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1340-jump-game-v](https://github.com/ashish9753/DSA-CODE/tree/main/1340-jump-game-v/) | Hard |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
