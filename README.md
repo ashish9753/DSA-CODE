@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
+| [0403-frog-jump](https://github.com/ashish9753/DSA-CODE/tree/main/0403-frog-jump/) | Hard |
 | [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
@@ -164,6 +165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0279-perfect-squares](https://github.com/ashish9753/DSA-CODE/tree/main/0279-perfect-squares/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
+| [0403-frog-jump](https://github.com/ashish9753/DSA-CODE/tree/main/0403-frog-jump/) | Hard |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0788-rotated-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0788-rotated-digits/) | Medium |
