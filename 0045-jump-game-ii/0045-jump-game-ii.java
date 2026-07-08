@@ -3,12 +3,12 @@ class Solution {
         int n = nums.length;
         int jump = 0;
         int stop = 0;
-        int fas = 0;
+        int max_jump = 0;
         for(int i = 0; i<n-1; i++){
-            fas = Math.max(fas,nums[i]+i);
+            max_jump = Math.max(max_jump,nums[i]+i);
             if(i == stop){
                 jump++;
-                stop = fas;
+                stop = max_jump;
             }
         }
         return jump;
