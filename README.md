@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
+| [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/ashish9753/DSA-CODE/tree/main/0322-coin-change/) | Medium |
 | [0377-combination-sum-iv](https://github.com/ashish9753/DSA-CODE/tree/main/0377-combination-sum-iv/) | Medium |
@@ -90,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/ashish9753/DSA-CODE/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0139-word-break](https://github.com/ashish9753/DSA-CODE/tree/main/0139-word-break/) | Medium |
+| [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/ashish9753/DSA-CODE/tree/main/0242-valid-anagram/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/ashish9753/DSA-CODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
@@ -269,6 +271,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/ashish9753/DSA-CODE/tree/main/0056-merge-intervals/) | Medium |
 | [0179-largest-number](https://github.com/ashish9753/DSA-CODE/tree/main/0179-largest-number/) | Medium |
+| [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/ashish9753/DSA-CODE/tree/main/0242-valid-anagram/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/ashish9753/DSA-CODE/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
@@ -474,6 +477,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashish9753/DSA-CODE/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
