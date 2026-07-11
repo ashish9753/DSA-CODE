@@ -14,7 +14,7 @@ class Solution {
         int r = matrix.length;
         int c = matrix.length;
 
-        for(int i = 0; i < r; i++){
+        for(int i = 0; i < r-1; i++){
             for(int j = i+1; j<c; j++){
                 int temp = matrix[i][j];
                 matrix[i][j] = matrix[j][i];
