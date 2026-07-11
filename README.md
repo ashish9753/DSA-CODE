@@ -144,6 +144,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0402-remove-k-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/ashish9753/DSA-CODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0796-rotate-string](https://github.com/ashish9753/DSA-CODE/tree/main/0796-rotate-string/) | Easy |
+| [1143-longest-common-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ashish9753/DSA-CODE/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
@@ -188,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0746-min-cost-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0788-rotated-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0788-rotated-digits/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1143-longest-common-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ashish9753/DSA-CODE/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1340-jump-game-v](https://github.com/ashish9753/DSA-CODE/tree/main/1340-jump-game-v/) | Hard |
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
