@@ -1,9 +1,8 @@
 class Solution {
     public int totalFruit(int[] fruits) {
         HashMap<Integer, Integer> map = new HashMap<>();
-        int left = 0;
         int maxFruit = 0;
-
+        int left = 0;
         for(int right = 0; right < fruits.length; right++){
             map.put(fruits[right], right);
 
@@ -12,7 +11,7 @@ class Solution {
                 map.remove(fruits[minIdx]);
                 left = minIdx+1;
             }
-            maxFruit = Math.max(maxFruit, (right-left)+1);
+            maxFruit = Math.max(maxFruit, (right - left) + 1);
         }
         return maxFruit;
     }
