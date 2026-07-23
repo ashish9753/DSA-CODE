@@ -1,19 +1,25 @@
 class Solution {
     public String countAndSay(int n) {
-        if(n == 1) return "1";
-        String say = countAndSay(n-1);
+        String s = "1";
 
-        StringBuilder result = new StringBuilder();
-        for(int i = 0; i<say.length(); i++){
-            char ch = say.charAt(i);
+        while(n > 1){
+            StringBuilder sb = new StringBuilder();
             int count = 1;
-            while(i < say.length()-1 && say.charAt(i+1) == ch){
-                count++;
-                i++;
+
+            for(int i = 1; i<s.length(); i++){
+                if(s.charAt(i) == s.charAt(i-1)) count++;
+                else{
+                    sb.append(count);
+                    sb.append(s.charAt(i-1));
+                    count = 1;
+                }
             }
-            result.append(count);
-            result.append(ch);
+            sb.append(count);
+            sb.append(s.charAt(s.length()-1));
+
+            s = sb.toString();
+            n--;
         }
-        return result.toString();
+        return s;
     }
 }
