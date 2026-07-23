@@ -125,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0031-next-permutation](https://github.com/ashish9753/DSA-CODE/tree/main/0031-next-permutation/) | Medium |
 | [0061-rotate-list](https://github.com/ashish9753/DSA-CODE/tree/main/0061-rotate-list/) | Medium |
+| [0125-valid-palindrome](https://github.com/ashish9753/DSA-CODE/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/ashish9753/DSA-CODE/tree/main/0344-reverse-string/) | Easy |
 | [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
@@ -137,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0038-count-and-say](https://github.com/ashish9753/DSA-CODE/tree/main/0038-count-and-say/) | Medium |
 | [0115-distinct-subsequences](https://github.com/ashish9753/DSA-CODE/tree/main/0115-distinct-subsequences/) | Hard |
+| [0125-valid-palindrome](https://github.com/ashish9753/DSA-CODE/tree/main/0125-valid-palindrome/) | Easy |
 | [0139-word-break](https://github.com/ashish9753/DSA-CODE/tree/main/0139-word-break/) | Medium |
 | [0179-largest-number](https://github.com/ashish9753/DSA-CODE/tree/main/0179-largest-number/) | Medium |
 | [0242-valid-anagram](https://github.com/ashish9753/DSA-CODE/tree/main/0242-valid-anagram/) | Easy |
