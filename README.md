@@ -66,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1340-jump-game-v](https://github.com/ashish9753/DSA-CODE/tree/main/1340-jump-game-v/) | Hard |
 | [1345-jump-game-iv](https://github.com/ashish9753/DSA-CODE/tree/main/1345-jump-game-iv/) | Hard |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ashish9753/DSA-CODE/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/ashish9753/DSA-CODE/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/ashish9753/DSA-CODE/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
@@ -291,6 +292,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashish9753/DSA-CODE/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1340-jump-game-v](https://github.com/ashish9753/DSA-CODE/tree/main/1340-jump-game-v/) | Hard |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2126-destroying-asteroids](https://github.com/ashish9753/DSA-CODE/tree/main/2126-destroying-asteroids/) | Medium |
@@ -519,6 +521,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
