@@ -1,13 +1,14 @@
 class Solution {
     public int helper(int[] cost, int idx, int[] DP){
-        if(idx <= 1) return cost[idx];
+        if(idx >= cost.length) return 0;
         if(DP[idx] != -1) return DP[idx];
-        return DP[idx] =  cost[idx] + Math.min(helper(cost, idx-1, DP), helper(cost, idx-2, DP));
+        int one = helper(cost, idx+1, DP);
+        int two = helper(cost, idx+2, DP);
+        return DP[idx] =  cost[idx] + Math.min(one, two);
     }
     public int minCostClimbingStairs(int[] cost) {
-        int n = cost.length;
-        int[] DP = new int[cost.length+1];
+        int[] DP = new int[cost.length];
         Arrays.fill(DP, -1);
-        return Math.min(helper(cost, n-1, DP), helper(cost, n-2, DP));
+        return Math.min(helper(cost, 0, DP), helper(cost, 1, DP));
     }
 }
