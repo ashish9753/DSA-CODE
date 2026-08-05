@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
+| [0268-missing-number](https://github.com/ashish9753/DSA-CODE/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/ashish9753/DSA-CODE/tree/main/0322-coin-change/) | Medium |
 | [0377-combination-sum-iv](https://github.com/ashish9753/DSA-CODE/tree/main/0377-combination-sum-iv/) | Medium |
@@ -96,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0139-word-break](https://github.com/ashish9753/DSA-CODE/tree/main/0139-word-break/) | Medium |
 | [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/ashish9753/DSA-CODE/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/ashish9753/DSA-CODE/tree/main/0268-missing-number/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/ashish9753/DSA-CODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
@@ -168,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ashish9753/DSA-CODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
+| [0268-missing-number](https://github.com/ashish9753/DSA-CODE/tree/main/0268-missing-number/) | Easy |
 | [0279-perfect-squares](https://github.com/ashish9753/DSA-CODE/tree/main/0279-perfect-squares/) | Medium |
 | [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
@@ -228,6 +231,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0191-number-of-1-bits](https://github.com/ashish9753/DSA-CODE/tree/main/0191-number-of-1-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/ashish9753/DSA-CODE/tree/main/0222-count-complete-tree-nodes/) | Easy |
 | [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
+| [0268-missing-number](https://github.com/ashish9753/DSA-CODE/tree/main/0268-missing-number/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/ashish9753/DSA-CODE/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ashish9753/DSA-CODE/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 ## Divide and Conquer
@@ -289,6 +293,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0179-largest-number](https://github.com/ashish9753/DSA-CODE/tree/main/0179-largest-number/) | Medium |
 | [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/ashish9753/DSA-CODE/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/ashish9753/DSA-CODE/tree/main/0268-missing-number/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/ashish9753/DSA-CODE/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ashish9753/DSA-CODE/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
@@ -318,6 +323,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ashish9753/DSA-CODE/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0222-count-complete-tree-nodes](https://github.com/ashish9753/DSA-CODE/tree/main/0222-count-complete-tree-nodes/) | Easy |
+| [0268-missing-number](https://github.com/ashish9753/DSA-CODE/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0493-reverse-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/0493-reverse-pairs/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
