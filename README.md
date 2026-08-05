@@ -73,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ashish9753/DSA-CODE/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1861-rotating-the-box](https://github.com/ashish9753/DSA-CODE/tree/main/1861-rotating-the-box/) | Medium |
 | [1914-cyclically-rotating-a-grid](https://github.com/ashish9753/DSA-CODE/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
+| [2089-find-target-indices-after-sorting-array](https://github.com/ashish9753/DSA-CODE/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2126-destroying-asteroids](https://github.com/ashish9753/DSA-CODE/tree/main/2126-destroying-asteroids/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -294,6 +295,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1340-jump-game-v](https://github.com/ashish9753/DSA-CODE/tree/main/1340-jump-game-v/) | Hard |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
+| [2089-find-target-indices-after-sorting-array](https://github.com/ashish9753/DSA-CODE/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2126-destroying-asteroids](https://github.com/ashish9753/DSA-CODE/tree/main/2126-destroying-asteroids/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/ashish9753/DSA-CODE/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -321,6 +323,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashish9753/DSA-CODE/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/ashish9753/DSA-CODE/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [2089-find-target-indices-after-sorting-array](https://github.com/ashish9753/DSA-CODE/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
