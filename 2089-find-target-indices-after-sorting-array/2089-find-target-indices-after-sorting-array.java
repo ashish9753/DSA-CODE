@@ -1,16 +1,15 @@
 class Solution {
     public List<Integer> targetIndices(int[] nums, int target) {
-        List<Integer> result = new ArrayList<>();
         int small = 0;
         int total = 0;
-        int n = nums.length;
-        for(int i=0; i<n; i++){
-            if(nums[i] < target) small++;
-            if(nums[i] == target) total++;
+        for(int i: nums){
+            if(i == target) total++;
+            if(i < target) small++;
         }
-        for(int i = 0; i<total; i++){
-            result.add(small);
-            small++;
+
+        ArrayList<Integer> result = new ArrayList<>();
+        for(int i = small; i<small+total; i++){
+            result.add(i);
         }
         return result;
     }
