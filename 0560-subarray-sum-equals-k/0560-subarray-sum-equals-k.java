@@ -11,11 +11,11 @@ class Solution {
         for(int i = 0; i < nums.length; i++){
             prefixsum += nums[i];
 
-            int remove = k - nums[i];
+            int remove = prefixsum - k;
 
             count += map.getOrDefault(remove, 0);
 
-            map.put(prefixsum, map.getOrDefault(remove, 0) + 1);
+            map.put(prefixsum, map.getOrDefault(prefixsum, 0) + 1);
         }
         return count;
     }
