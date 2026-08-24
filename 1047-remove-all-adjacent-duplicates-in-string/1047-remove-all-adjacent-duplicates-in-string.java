@@ -1,22 +1,18 @@
 class Solution {
     public String removeDuplicates(String s) {
         Stack<Character> st = new Stack<>();
-
-        for(char c: s.toCharArray()){
-            int len = st.size();
-
-            if(len > 0 && st.peek() == c){
+        for(char i : s.toCharArray()){
+            if(!st.empty() && st.peek() == i){
                 st.pop();
             }
             else{
-                st.push(c);
+                st.add(i);
             }
         }
         StringBuilder sb = new StringBuilder();
-        while(!st.isEmpty()){
-            sb.append(st.pop());
+        for(char i : st){
+            sb.append(i);
         }
-        sb.reverse();
         return sb.toString();
     }
 }
