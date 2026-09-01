@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0051-n-queens](https://github.com/ashish9753/DSA-CODE/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/ashish9753/DSA-CODE/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0090-subsets-ii/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/ashish9753/DSA-CODE/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/ashish9753/DSA-CODE/tree/main/0257-binary-tree-paths/) | Easy |
 ## Two Pointers
@@ -160,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0038-count-and-say](https://github.com/ashish9753/DSA-CODE/tree/main/0038-count-and-say/) | Medium |
 | [0115-distinct-subsequences](https://github.com/ashish9753/DSA-CODE/tree/main/0115-distinct-subsequences/) | Hard |
 | [0125-valid-palindrome](https://github.com/ashish9753/DSA-CODE/tree/main/0125-valid-palindrome/) | Easy |
+| [0131-palindrome-partitioning](https://github.com/ashish9753/DSA-CODE/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/ashish9753/DSA-CODE/tree/main/0139-word-break/) | Medium |
 | [0179-largest-number](https://github.com/ashish9753/DSA-CODE/tree/main/0179-largest-number/) | Medium |
 | [0242-valid-anagram](https://github.com/ashish9753/DSA-CODE/tree/main/0242-valid-anagram/) | Easy |
@@ -208,6 +210,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0118-pascals-triangle](https://github.com/ashish9753/DSA-CODE/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/ashish9753/DSA-CODE/tree/main/0120-triangle/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
+| [0131-palindrome-partitioning](https://github.com/ashish9753/DSA-CODE/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/ashish9753/DSA-CODE/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/ashish9753/DSA-CODE/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0213-house-robber-ii/) | Medium |
