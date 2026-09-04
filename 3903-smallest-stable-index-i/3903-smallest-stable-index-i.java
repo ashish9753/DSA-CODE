@@ -1,22 +1,21 @@
 class Solution {
     public int firstStableIndex(int[] nums, int k) {
-        int max = Integer.MIN_VALUE;
+        int min = Integer.MAX_VALUE;
         int n = nums.length;
+
+        int[] arr = new int[n];
+
+        for(int i = n-1; i>= 0; i--){
+            min = Math.min(min, nums[i]);
+            arr[i] = min;
+        }
+
+        int max = Integer.MIN_VALUE;
 
         for(int i = 0; i<n; i++){
             max = Math.max(max, nums[i]);
-            System.out.println("max" + max);
-            int min = Integer.MAX_VALUE;
-
-            for(int j = i; j<n; j++){
-                min = Math.min(min, nums[j]);
-            }
-            System.out.print("max" + min);
-
-
-            if((max - min) <= k) return i;
+            if(Math.abs(max - arr[i]) <= k) return i;
         }
         return -1;
-        
     }
 }
