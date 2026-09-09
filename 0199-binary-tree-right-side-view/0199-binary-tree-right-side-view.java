@@ -16,18 +16,19 @@
 class Solution {
     public List<Integer> result = new ArrayList<>();
 
-    public void dfs(TreeNode root, int level){
+    public void helper(TreeNode root, int level){
         if(root == null) return;
 
         if(level == result.size()){
             result.add(root.val);
         }
-        dfs(root.right, level+1);
-        dfs(root.left, level+1);
-    }
 
+        helper(root.right, level+1);
+        helper(root.left, level+1);
+
+    }
     public List<Integer> rightSideView(TreeNode root) {
-        dfs(root, 0);
+        helper(root, 0);
         return result;
     }
 }
