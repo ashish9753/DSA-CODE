@@ -1,19 +1,15 @@
 class Solution {
     public int helper(int n, int[] DP){
-        if(n < 0) return 0;
-        if(n == 0) return 1;
-        if(DP[n] != -1){
-            return DP[n];
-        }
-        int one_step = helper(n-1, DP);
-        int two_step = helper(n-2, DP);
+        if(n == 1 || n == 2) return n;
 
-        return DP[n] =  one_step + two_step;
+        if(DP[n] != -1) return DP[n];
+
+        return DP[n] = helper(n - 1, DP) + helper(n - 2, DP) ;
     }
     public int climbStairs(int n) {
         int[] DP = new int[n+1];
+        
         Arrays.fill(DP, -1);
-
         return helper(n, DP);
     }
 }
