@@ -1,13 +1,36 @@
 class Solution {
     public int minimumTotal(List<List<Integer>> triangle) {
-        int height = triangle.size();
-        int DP[][] = new int[height+1][height+1];
-        for(int i = height-1; i>=0; i--){
-            for(int j = 0; j<=i; j++){
-                DP[i][j] = triangle.get(i).get(j) + Math.min(DP[i+
-                1][j], DP[i+1][j+1]);
+
+        int n = triangle.size(); 
+        int m = triangle.get(n-1).size();
+
+
+        int[][] DP = new int[n][m];
+
+        for(int i = 0; i<n; i++){
+            Arrays.fill(DP[i], Integer.MAX_VALUE);
+        }
+
+        for(int i = 0; i < triangle.get(0).size(); i++){
+            DP[0][i] = triangle.get(0).get(i);
+        }
+
+        for(int i = 1; i<n; i++){
+            for(int j = 0; j< triangle.get(i).size(); j++){
+                int tl = (j == 0) ? Integer.MAX_VALUE : DP[i-1][j-1];
+                int top = DP[i-1][j];
+
+                DP[i][j] = (Math.min(tl, top)) + triangle.get(i).get(j);
+
             }
         }
-        return DP[0][0];
+
+        int min = Integer.MAX_VALUE;
+
+        for(int i = 0; i< DP[0].length; i++){
+            min = Math.min(min, DP[DP.length-1][i]);
+        }
+
+        return min;
     }
 }
