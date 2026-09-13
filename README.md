@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/ashish9753/DSA-CODE/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/ashish9753/DSA-CODE/tree/main/0130-surrounded-regions/) | Medium |
 | [0135-candy](https://github.com/ashish9753/DSA-CODE/tree/main/0135-candy/) | Hard |
+| [0136-single-number](https://github.com/ashish9753/DSA-CODE/tree/main/0136-single-number/) | Easy |
 | [0139-word-break](https://github.com/ashish9753/DSA-CODE/tree/main/0139-word-break/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ashish9753/DSA-CODE/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
@@ -263,6 +264,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0078-subsets](https://github.com/ashish9753/DSA-CODE/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0090-subsets-ii/) | Medium |
+| [0136-single-number](https://github.com/ashish9753/DSA-CODE/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/ashish9753/DSA-CODE/tree/main/0191-number-of-1-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/ashish9753/DSA-CODE/tree/main/0222-count-complete-tree-nodes/) | Easy |
 | [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
