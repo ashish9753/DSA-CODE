@@ -1,55 +1,56 @@
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
 class Solution {
-    public void reverse(int[] arr, int lo, int hi){
-        while(lo < hi){
-            int temp = arr[lo];
-            arr[lo] = arr[hi];
-            arr[hi] = temp;
-            lo++;
-            hi--;
+    public ListNode reverse(ListNode head){
+        ListNode curr = head;
+        ListNode prev = null;
+
+        while(curr != null){
+            ListNode next = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
         }
+        return prev;
     }
+
     public ListNode reverseKGroup(ListNode head, int k) {
-        int n = 0;
-        ListNode temp = head;
-        while(temp != null){
-            n++;
-            temp = temp.next;
-        }
 
-        int[] arr = new int[n];
+        if (head == null || k == 1) return head;
 
-        temp = head;
-        int i = 0;
-        while(temp != null){
-            arr[i++] = temp.val;
-            temp = temp.next;
-        }
+        int count = 0;
+        ListNode start = head;
+        ListNode end = head;
 
-        i = 0;
-        int j = i+k-1;
+        boolean headupdated = false;
 
-        while(j < n){
-            reverse(arr, i, j);
-            i = j+1;
-            j = i+k-1;
-        }
+        ListNode prev = null; 
 
-        temp = head;
+        while(end != null){
+            count++;
 
+            if(count == k){
+                ListNode next = end.next;
+                end.next = null;
 
-        for(int l: arr){
-            temp.val = l;
-            temp = temp.next;
+                ListNode newOne = reverse(start);
+
+                if(!headupdated){
+                    head = newOne;
+                    headupdated = true;
+                } else {
+                    prev.next = newOne; 
+                }
+
+                prev = start; 
+
+                start.next = next; 
+                start = next;
+                end = start;
+
+                count = 0;
+            } 
+            else { 
+                end = end.next; 
+            }
         }
 
         return head;
