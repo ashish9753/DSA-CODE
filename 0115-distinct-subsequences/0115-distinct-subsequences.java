@@ -1,29 +1,27 @@
 class Solution {
-    public int helper(String s, String t, int idx1, int idx2, int[][] DP){
-        if(idx2 >= t.length()) return 1;
+    public int numDistinct(String s, String t) {
+        int r = s.length();
+        int c = t.length();
+        int[][] DP = new int[r+1][c+1];
 
-        if(idx1 >= s.length()) return 0;
-
-        if(DP[idx1][idx2] != -1) return DP[idx1][idx2];
+        for(int j = 0; j<=r; j++){
+            DP[j][0] = 1;
+        }
 
         
-        if (s.charAt(idx1) == t.charAt(idx2)) {
-            return DP[idx1][idx2] =
-                helper(s, t, idx1 + 1, idx2 + 1, DP)
-                + helper(s, t, idx1 + 1, idx2, DP);
+
+        for(int i = 1; i<=r; i++){
+            for(int j = 1; j<=c; j++){
+
+                if (s.charAt(i - 1) == t.charAt(j - 1)) {
+                    DP[i][j] = DP[i - 1][j - 1] + DP[i - 1][j];
+                } else {
+                    DP[i][j] = DP[i - 1][j];
+                }
+            }
         }
 
-        return DP[idx1][idx2] = helper(s, t, idx1 + 1, idx2, DP);
-    }
 
-
-    public int numDistinct(String s, String t) {
-        int[][] DP = new int[s.length()][t.length()];
-
-        for(int i = 0; i<s.length(); i++){
-            Arrays.fill(DP[i], -1);
-        }
-
-        return helper(s, t, 0, 0, DP);
+        return DP[r][c];
     }
 }
