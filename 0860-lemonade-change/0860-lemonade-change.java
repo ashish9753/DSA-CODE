@@ -1,28 +1,30 @@
 class Solution {
     public boolean lemonadeChange(int[] bills) {
-        int n = bills.length;
         int five = 0;
         int ten = 0;
         int twenty = 0;
-        for(int i = 0; i < n; i++){
-            if(bills[i] == 5){
-                five++;
-            }
-            else if(bills[i] == 10 && five > 0){
-                five--;
-                ten++;
-            }
-            else if((bills[i] == 20 && ten > 0 && five > 0)){
-                ten--;
-                five--;
-                twenty++;
-            }
-            else if((bills[i] == 20 && five >= 3)){
-                five -= 3;
-                twenty++;
+
+        for(int i: bills){
+            if(i == 5) five++;
+
+            else if(i == 10){
+                if(five <= 0) return false;
+                else{
+                    five--;
+                    ten++;
+                }
             }
             else{
-                return false;
+                if(ten >= 1 && five >= 1){
+                    twenty++;
+                    five--;
+                    ten--;
+                }
+                else if(five >= 3){
+                    twenty++;
+                    five -= 3;
+                }
+                else return false;
             }
         }
         return true;
