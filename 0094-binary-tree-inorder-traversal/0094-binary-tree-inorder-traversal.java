@@ -15,15 +15,18 @@
  */
 class Solution {
     public void DFS(TreeNode root, List<Integer> result){
-        if(root ==  null) return;
+        if(root == null) return;
 
         DFS(root.left, result);
         result.add(root.val);
         DFS(root.right, result);
+
     }
     public List<Integer> inorderTraversal(TreeNode root) {
         List<Integer> result = new ArrayList<>();
+
         DFS(root, result);
+
         return result;
     }
 }
