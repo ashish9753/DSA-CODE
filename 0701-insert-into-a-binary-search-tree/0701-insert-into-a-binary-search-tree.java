@@ -14,27 +14,34 @@
  * }
  */
 class Solution {
-    public void insert(TreeNode root, TreeNode node){
-        if(node.val > root.val){
-            if (root.right != null){
-                insert(root.right, node);
-            }
-            else root.right = node;
-        }
-
-        else if(node.val < root.val){
-            if(root.left != null){
-                insert(root.left, node);
-            }
-            else root.left = node;
-        }
-    }
-
     public TreeNode insertIntoBST(TreeNode root, int val) {
-        TreeNode node = new TreeNode(val);
-        if(root == null ) return node;
-        insert(root, node);
+        TreeNode newNode = new TreeNode(val);
+
+        TreeNode temp = root;
+
+        if(root == null) return newNode;
+
+        while(temp != null){
+            if(temp.val < val){
+                if(temp.right == null){
+                    temp.right = newNode;
+                    break;
+                }
+
+                temp = temp.right;
+
+            }
+            else{
+                if(temp.left == null){
+                    temp.left = newNode;
+                    break;
+                }
+
+                temp = temp.left;
+
+            }
+        }
+
         return root;
     }
-
 }
