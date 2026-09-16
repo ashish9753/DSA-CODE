@@ -1,21 +1,24 @@
 class Solution {
     public int[][] merge(int[][] intervals) {
-        if(intervals.length <= 0) return intervals;
+        Arrays.sort(intervals, (a, b)->{
+            return Integer.compare(a[0], b[0]);
+        });
 
-        Arrays.sort(intervals, (a,b) -> a[0] - b[0]);
         List<int[]> result = new ArrayList<>();
-        int[] lastArr = intervals[0];
-        result.add(lastArr);
+
+        int[] lastarr = intervals[0];
+        result.add(intervals[0]);
 
         for(int[] inter: intervals){
-            if(inter[0] <= lastArr[1]){
-                lastArr[1] = Math.max(inter[1], lastArr[1]);
+            if(inter[0] <= lastarr[1]){
+                lastarr[1] = Math.max(inter[1], lastarr[1]);
             }
             else{
+                lastarr = inter;
                 result.add(inter);
-                lastArr = inter;
             }
         }
-        return result.toArray(new int[result.size()][]);
+
+        return result.toArray(new int[result.size()][]);        
     }
 }
