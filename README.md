@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/ashish9753/DSA-CODE/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0048-rotate-image](https://github.com/ashish9753/DSA-CODE/tree/main/0048-rotate-image/) | Medium |
+| [0049-group-anagrams](https://github.com/ashish9753/DSA-CODE/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/ashish9753/DSA-CODE/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/ashish9753/DSA-CODE/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/ashish9753/DSA-CODE/tree/main/0054-spiral-matrix/) | Medium |
@@ -116,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ashish9753/DSA-CODE/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ashish9753/DSA-CODE/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0049-group-anagrams](https://github.com/ashish9753/DSA-CODE/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ashish9753/DSA-CODE/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -186,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0038-count-and-say](https://github.com/ashish9753/DSA-CODE/tree/main/0038-count-and-say/) | Medium |
+| [0049-group-anagrams](https://github.com/ashish9753/DSA-CODE/tree/main/0049-group-anagrams/) | Medium |
 | [0115-distinct-subsequences](https://github.com/ashish9753/DSA-CODE/tree/main/0115-distinct-subsequences/) | Hard |
 | [0125-valid-palindrome](https://github.com/ashish9753/DSA-CODE/tree/main/0125-valid-palindrome/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/ashish9753/DSA-CODE/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -359,6 +362,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/ashish9753/DSA-CODE/tree/main/0015-3sum/) | Medium |
+| [0049-group-anagrams](https://github.com/ashish9753/DSA-CODE/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/ashish9753/DSA-CODE/tree/main/0056-merge-intervals/) | Medium |
 | [0179-largest-number](https://github.com/ashish9753/DSA-CODE/tree/main/0179-largest-number/) | Medium |
 | [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
