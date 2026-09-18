@@ -1,19 +1,20 @@
 class Solution {
-    public void helper(int[] arr, int idx, List<List<Integer>> result, List<Integer> temp){
-        if(idx >= arr.length){
+    public void helper(int[] nums, int idx, List<Integer> temp, List<List<Integer>> result){
+        if(idx >= nums.length){
             result.add(new ArrayList<>(temp));
             return;
         }
-        temp.add(arr[idx]);
-        helper(arr, idx+1, result, temp);
+        temp.add(nums[idx]);
+        helper(nums, idx +1, temp, result);
         temp.remove(temp.size()-1);
-        helper(arr, idx+1, result, temp);
+        helper(nums, idx+1, temp, result);
     }
     public List<List<Integer>> subsets(int[] nums) {
-        Arrays.sort(nums);  
+        List<Integer> temp  = new ArrayList<>();
         List<List<Integer>> result = new ArrayList<>();
-        List<Integer> temp = new ArrayList<>();
-        helper(nums, 0, result, temp);
+
+        helper(nums, 0, temp, result);
+
         return result;
     }
 }
