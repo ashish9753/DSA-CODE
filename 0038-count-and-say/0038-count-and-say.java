@@ -1,32 +1,19 @@
 class Solution {
     public String countAndSay(int n) {
-        String s = "1";
+        if(n == 1) return "1";
+        String say = countAndSay(n-1);
 
-        while(n > 1){
-            int count = 0;
-            String temp = "";
-            char curr = s.charAt(0);
-
-            for(char ch: s.toCharArray()){
-                if(ch == curr){
-                    count++;
-                }
-                else{
-                    temp += count;
-                    temp += curr;
-                    count = 1;
-                    curr = ch;
-                }
+        StringBuilder result = new StringBuilder();
+        for(int i = 0; i<say.length(); i++){
+            char ch = say.charAt(i);
+            int count = 1;
+            while(i < say.length()-1 && say.charAt(i+1) == ch){
+                count++;
+                i++;
             }
-            temp += count;
-            temp += curr;
-
-
-            s = temp;
-
-            n--;
+            result.append(count);
+            result.append(ch);
         }
-
-        return s;
+        return result.toString();
     }
 }
