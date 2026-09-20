@@ -3,23 +3,30 @@ class Solution {
         String s = "1";
 
         while(n > 1){
-            StringBuilder sb = new StringBuilder();
-            int count = 1;
+            int count = 0;
+            String temp = "";
+            char curr = s.charAt(0);
 
-            for(int i = 1; i<s.length(); i++){
-                if(s.charAt(i) == s.charAt(i-1)) count++;
+            for(char ch: s.toCharArray()){
+                if(ch == curr){
+                    count++;
+                }
                 else{
-                    sb.append(count);
-                    sb.append(s.charAt(i-1));
+                    temp += count;
+                    temp += curr;
                     count = 1;
+                    curr = ch;
                 }
             }
-            sb.append(count);
-            sb.append(s.charAt(s.length()-1));
+            temp += count;
+            temp += curr;
 
-            s = sb.toString();
+
+            s = temp;
+
             n--;
         }
+
         return s;
     }
 }
