@@ -1,9 +1,16 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        String s = ""+x;
-        for(int i = 0; i<s.length(); i++){
-            if(s.charAt(i) != s.charAt((s.length()-1) - i)) return false;
+        if(x < 0 || (x != 0 && x%10 == 0)) return false;
+
+        int temp = x;
+        int rev = 0;
+        while(temp != 0){
+            int last = temp %10;
+            rev = rev*10 + last;
+            temp /= 10;
         }
-        return true;
+
+        return (rev == x);
+
     }
 }
