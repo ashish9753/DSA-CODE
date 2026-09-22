@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/ashish9753/DSA-CODE/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/ashish9753/DSA-CODE/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/ashish9753/DSA-CODE/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/ashish9753/DSA-CODE/tree/main/0031-next-permutation/) | Medium |
@@ -166,6 +167,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ashish9753/DSA-CODE/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0011-container-with-most-water](https://github.com/ashish9753/DSA-CODE/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/ashish9753/DSA-CODE/tree/main/0015-3sum/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0031-next-permutation](https://github.com/ashish9753/DSA-CODE/tree/main/0031-next-permutation/) | Medium |
@@ -352,6 +354,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/ashish9753/DSA-CODE/tree/main/0011-container-with-most-water/) | Medium |
 | [0045-jump-game-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/ashish9753/DSA-CODE/tree/main/0055-jump-game/) | Medium |
 | [0135-candy](https://github.com/ashish9753/DSA-CODE/tree/main/0135-candy/) | Hard |
