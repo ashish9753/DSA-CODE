@@ -3,10 +3,9 @@ class Solution {
         HashSet<Character> set = new HashSet<>();
 
         int left = 0;
-        int right = 0;
-
         int count = 0;
         int max = 0;
+        int right = 0;
 
         while(right < s.length()){
             if(!set.contains(s.charAt(right))){
@@ -17,8 +16,8 @@ class Solution {
             }
             else{
                 set.remove(s.charAt(left));
-                count--;
                 left++;
+                count--;
             }
         }
 
