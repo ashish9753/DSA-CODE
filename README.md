@@ -84,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ashish9753/DSA-CODE/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ashish9753/DSA-CODE/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/ashish9753/DSA-CODE/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1306-jump-game-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1306-jump-game-iii/) | Medium |
 | [1340-jump-game-v](https://github.com/ashish9753/DSA-CODE/tree/main/1340-jump-game-v/) | Hard |
 | [1345-jump-game-iv](https://github.com/ashish9753/DSA-CODE/tree/main/1345-jump-game-iv/) | Hard |
