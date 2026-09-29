@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2553-separate-the-digits-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/ashish9753/DSA-CODE/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ashish9753/DSA-CODE/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
+| [2678-number-of-senior-citizens](https://github.com/ashish9753/DSA-CODE/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/ashish9753/DSA-CODE/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/ashish9753/DSA-CODE/tree/main/2784-check-if-array-is-good/) | Easy |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
@@ -221,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
+| [2678-number-of-senior-citizens](https://github.com/ashish9753/DSA-CODE/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3110-score-of-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/3110-score-of-a-string/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ashish9753/DSA-CODE/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
