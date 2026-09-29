@@ -17,10 +17,10 @@ class Solution {
     public int count = 0;
     public int result = -1;
 
-    public void inorder(TreeNode root, int k){
+    public void helper(TreeNode root, int k){
         if(root == null) return;
 
-        inorder(root.left, k);
+        helper(root.left, k);
         count++;
 
         if(count == k){
@@ -28,11 +28,11 @@ class Solution {
             return;
         }
 
-        inorder(root.right, k);
-    }
+        helper(root.right, k);
 
+    }
     public int kthSmallest(TreeNode root, int k) {
-        inorder(root, k);
+        helper(root, k);
         return result;
     }
 }
