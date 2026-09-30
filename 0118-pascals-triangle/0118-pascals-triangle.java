@@ -1,20 +1,20 @@
 class Solution {
     public List<List<Integer>> generate(int numRows) {
         List<List<Integer>> result = new ArrayList<>();
-        int col = 1;
+
         for(int i = 0; i<numRows; i++){
             List<Integer> temp = new ArrayList<>();
-            for(int j = 0; j<col; j++){
-                if(j == 0 || j == col-1){
-                    temp.add(1);
-                }
+
+            for(int j = 0; j <= i; j++){
+                if(j == 0 || j == i) temp.add(1);
+
                 else{
-                    int val = result.get(i-1).get(j-1) + result.get(i-1).get(j);
-                    temp.add(val);
+                    List<Integer> lastrow = result.get(i-1);
+
+                    temp.add(lastrow.get(j-1) + lastrow.get(j));
                 }
             }
-            result.add(new ArrayList<>(temp));
-            col++;
+            result.add(temp);
         }
         return result;
     }
