@@ -2,28 +2,24 @@ class Solution {
     public int numUniqueEmails(String[] emails) {
         HashSet<String> set = new HashSet<>();
 
-        for (String word : emails) {
+        for (String email : emails) {
 
-            String s = "";
-            int i = 0;
+            String[] parts = email.split("@");
 
-            while (i < word.length()) {
-                if (word.charAt(i) == '+' || word.charAt(i) == '@') break;
+            String local = parts[0];
+            String domain = parts[1];
 
-                if (word.charAt(i) != '.') {
-                    s += word.charAt(i);
-                }
+            // Remove everything after '+'
+            int plus = local.indexOf('+');
 
-                i++;
+            if (plus != -1) {
+                local = local.substring(0, plus);
             }
 
-            while (i < word.length()) {
-                if (word.charAt(i) == '@') break;
-                i++;
-            }
+            // Remove '.'
+            local = local.replace(".", "");
 
-            s = s + word.substring(i);
-            set.add(s);
+            set.add(local + "@" + domain);
         }
 
         return set.size();
