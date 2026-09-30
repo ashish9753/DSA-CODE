@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0860-lemonade-change](https://github.com/ashish9753/DSA-CODE/tree/main/0860-lemonade-change/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/ashish9753/DSA-CODE/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/ashish9753/DSA-CODE/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashish9753/DSA-CODE/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -139,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/ashish9753/DSA-CODE/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/ashish9753/DSA-CODE/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashish9753/DSA-CODE/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -217,6 +219,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0424-longest-repeating-character-replacement](https://github.com/ashish9753/DSA-CODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0647-palindromic-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/0647-palindromic-substrings/) | Medium |
 | [0796-rotate-string](https://github.com/ashish9753/DSA-CODE/tree/main/0796-rotate-string/) | Easy |
+| [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashish9753/DSA-CODE/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ashish9753/DSA-CODE/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
