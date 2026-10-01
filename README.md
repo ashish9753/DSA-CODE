@@ -107,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1929-concatenation-of-array](https://github.com/ashish9753/DSA-CODE/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ashish9753/DSA-CODE/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/ashish9753/DSA-CODE/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2126-destroying-asteroids](https://github.com/ashish9753/DSA-CODE/tree/main/2126-destroying-asteroids/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/ashish9753/DSA-CODE/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
@@ -199,6 +200,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1861-rotating-the-box](https://github.com/ashish9753/DSA-CODE/tree/main/1861-rotating-the-box/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/ashish9753/DSA-CODE/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/ashish9753/DSA-CODE/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
@@ -238,6 +240,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1408-string-matching-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1408-string-matching-in-an-array/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/ashish9753/DSA-CODE/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [2678-number-of-senior-citizens](https://github.com/ashish9753/DSA-CODE/tree/main/2678-number-of-senior-citizens/) | Easy |
