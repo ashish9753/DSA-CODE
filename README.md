@@ -103,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ashish9753/DSA-CODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ashish9753/DSA-CODE/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/ashish9753/DSA-CODE/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/ashish9753/DSA-CODE/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ashish9753/DSA-CODE/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -244,6 +245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ashish9753/DSA-CODE/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1408-string-matching-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1408-string-matching-in-an-array/) | Easy |
+| [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ashish9753/DSA-CODE/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
@@ -378,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0735-asteroid-collision](https://github.com/ashish9753/DSA-CODE/tree/main/0735-asteroid-collision/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashish9753/DSA-CODE/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
