@@ -1,21 +1,20 @@
 class Solution {
-    public void helper(int n,String s, int open, int close, List<String> result){
+    public void helper(int n, List<String> result, String s, int open, int close){
         if(s.length() == n*2){
             result.add(s);
             return;
         }
+
         if(open < n){
-            helper(n, s+"(", open+1, close, result);
+            helper(n, result, s+"(", open+1, close);
         }
         if(close < open){
-            helper(n, s+")", open, close+1, result);
+            helper(n, result, s+")", open, close+1);
         }
     }
     public List<String> generateParenthesis(int n) {
-        int open = 0;
-        int close = 0;
         List<String> result = new ArrayList<>();
-        helper(n, "", open, close, result);
+        helper(n, result, "", 0, 0);
         return result;
     }
 }
