@@ -1,17 +1,19 @@
 class Solution {
+    public int helper(int n, int[] DP){
+
+        if(n == 0 || n == 1) return n;
+        if(n == 2) return 1;
+
+        if(DP[n] != -1) return DP[n];
+
+        return DP[n] = helper(n - 1, DP) + helper(n-2, DP) + helper(n-3, DP);
+
+    }
+
     public int tribonacci(int n) {
-        if (n == 0) return 0;
-        if (n == 1) return 1;
+        int[] DP = new int[n+1];
+        Arrays.fill(DP, -1);
 
-        List<Integer> result = new ArrayList<>();
-        result.add(0);
-        result.add(1);
-        result.add(1);
-
-        for (int i = 3; i <= n; i++) {
-            result.add(result.get(i - 1) + result.get(i - 2) + result.get(i - 3)); 
-        }
-
-        return result.get(n);
+        return helper(n, DP);
     }
 }
