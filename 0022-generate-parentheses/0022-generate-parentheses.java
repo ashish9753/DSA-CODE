@@ -6,7 +6,7 @@ class Solution {
         }
 
         if(open < n){
-            helper(n, result, s+"(", open+1, close);
+            helper(n , result, s+"(", open +1, close);
         }
         if(close < open){
             helper(n, result, s+")", open, close+1);
@@ -14,7 +14,8 @@ class Solution {
     }
     public List<String> generateParenthesis(int n) {
         List<String> result = new ArrayList<>();
-        helper(n, result, "", 0, 0);
+        helper(n, result, "",0, 0);
+
         return result;
     }
 }
