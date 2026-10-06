@@ -1,29 +1,77 @@
 class Solution {
     public boolean backspaceCompare(String s, String t) {
-        List<Character> list1 = new ArrayList<>();
+        int deleteCount = 0;
+        String s1 = "";
+        int i = s.length()-1; 
+        
 
-        for(char c: s.toCharArray()){
-            if(c == '#'){
-                if(list1.isEmpty()) continue;
-                list1.remove(list1.size()-1);
+        while(i>=0){
+
+            if(s.charAt(i)== '#'){
+                deleteCount++;
+                i--;
             }
             else{
-                list1.add(c);
+                if(deleteCount > 0){
+                    while(i >= 0 && deleteCount > 0){
+                        if(s.charAt(i) == '#'){
+                            deleteCount++;
+                            i--;
+                        }
+                        else{
+                            deleteCount--;
+                            i--;
+                        }
+                    }
+                }
+                else{
+                    if(i >= 0){
+                        s1 += s.charAt(i);
+                        i--;
+                    }
+                }
+                
             }
+
         }
 
-        List<Character> list2 = new ArrayList<>();
 
-        for(char c: t.toCharArray()){
-            if(c == '#'){
-                if(list2.isEmpty()) continue;
-                list2.remove(list2.size()-1);
+        deleteCount = 0;
+        String s2 = "";
+        i = t.length()-1; 
+
+        while(i>=0){
+
+            if(t.charAt(i)== '#'){
+                deleteCount++;
+                i--;
             }
             else{
-                list2.add(c);
+                if(deleteCount > 0){
+                    while(i >= 0 && deleteCount > 0){
+                        if(t.charAt(i) == '#'){
+                            deleteCount++;
+                            i--;
+                        }
+                        else{
+                            deleteCount--;
+                            i--;
+                        }
+                    }
+                }
+                else{
+                    if(i >= 0){
+                        s2 += t.charAt(i);
+                        i--;
+                    }
+                }
+                
             }
+
         }
 
-        return list1.equals(list2);
+
+        return s1.equals(s2);
+        
     }
 }
