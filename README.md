@@ -213,6 +213,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0647-palindromic-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/0647-palindromic-substrings/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ashish9753/DSA-CODE/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0844-backspace-string-compare](https://github.com/ashish9753/DSA-CODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/ashish9753/DSA-CODE/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/ashish9753/DSA-CODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
@@ -255,6 +256,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0678-valid-parenthesis-string](https://github.com/ashish9753/DSA-CODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0796-rotate-string](https://github.com/ashish9753/DSA-CODE/tree/main/0796-rotate-string/) | Easy |
+| [0844-backspace-string-compare](https://github.com/ashish9753/DSA-CODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/0856-score-of-parentheses/) | Medium |
 | [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashish9753/DSA-CODE/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
@@ -410,6 +412,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0678-valid-parenthesis-string](https://github.com/ashish9753/DSA-CODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0682-baseball-game](https://github.com/ashish9753/DSA-CODE/tree/main/0682-baseball-game/) | Easy |
 | [0735-asteroid-collision](https://github.com/ashish9753/DSA-CODE/tree/main/0735-asteroid-collision/) | Medium |
+| [0844-backspace-string-compare](https://github.com/ashish9753/DSA-CODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/0856-score-of-parentheses/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashish9753/DSA-CODE/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
@@ -430,6 +433,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/ashish9753/DSA-CODE/tree/main/0054-spiral-matrix/) | Medium |
 | [0682-baseball-game](https://github.com/ashish9753/DSA-CODE/tree/main/0682-baseball-game/) | Easy |
 | [0735-asteroid-collision](https://github.com/ashish9753/DSA-CODE/tree/main/0735-asteroid-collision/) | Medium |
+| [0844-backspace-string-compare](https://github.com/ashish9753/DSA-CODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [1914-cyclically-rotating-a-grid](https://github.com/ashish9753/DSA-CODE/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1929-concatenation-of-array](https://github.com/ashish9753/DSA-CODE/tree/main/1929-concatenation-of-array/) | Easy |
 | [2181-merge-nodes-in-between-zeros](https://github.com/ashish9753/DSA-CODE/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
