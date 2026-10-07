@@ -859,6 +859,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0543-diameter-of-binary-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
