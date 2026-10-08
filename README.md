@@ -122,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2089-find-target-indices-after-sorting-array](https://github.com/ashish9753/DSA-CODE/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ashish9753/DSA-CODE/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [2109-adding-spaces-to-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2126-destroying-asteroids](https://github.com/ashish9753/DSA-CODE/tree/main/2126-destroying-asteroids/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -226,6 +227,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1861-rotating-the-box](https://github.com/ashish9753/DSA-CODE/tree/main/1861-rotating-the-box/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ashish9753/DSA-CODE/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [2109-adding-spaces-to-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
@@ -277,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ashish9753/DSA-CODE/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [2109-adding-spaces-to-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/ashish9753/DSA-CODE/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
@@ -450,6 +453,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0844-backspace-string-compare](https://github.com/ashish9753/DSA-CODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [1914-cyclically-rotating-a-grid](https://github.com/ashish9753/DSA-CODE/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1929-concatenation-of-array](https://github.com/ashish9753/DSA-CODE/tree/main/1929-concatenation-of-array/) | Easy |
+| [2109-adding-spaces-to-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2181-merge-nodes-in-between-zeros](https://github.com/ashish9753/DSA-CODE/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2460-apply-operations-to-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
