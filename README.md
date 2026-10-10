@@ -283,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ashish9753/DSA-CODE/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1408-string-matching-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1408-string-matching-in-an-array/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ashish9753/DSA-CODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1544-make-the-string-great](https://github.com/ashish9753/DSA-CODE/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ashish9753/DSA-CODE/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
@@ -446,6 +447,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashish9753/DSA-CODE/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ashish9753/DSA-CODE/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ashish9753/DSA-CODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1544-make-the-string-great](https://github.com/ashish9753/DSA-CODE/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 | [2487-remove-nodes-from-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Monotonic Stack
