@@ -133,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2678-number-of-senior-citizens](https://github.com/ashish9753/DSA-CODE/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/ashish9753/DSA-CODE/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/ashish9753/DSA-CODE/tree/main/2784-check-if-array-is-good/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/ashish9753/DSA-CODE/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ashish9753/DSA-CODE/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/ashish9753/DSA-CODE/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -180,6 +181,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/ashish9753/DSA-CODE/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ashish9753/DSA-CODE/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/ashish9753/DSA-CODE/tree/main/2784-check-if-array-is-good/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/ashish9753/DSA-CODE/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ashish9753/DSA-CODE/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/ashish9753/DSA-CODE/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
@@ -316,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ashish9753/DSA-CODE/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1922-count-good-numbers](https://github.com/ashish9753/DSA-CODE/tree/main/1922-count-good-numbers/) | Medium |
+| [2965-find-missing-and-repeated-values](https://github.com/ashish9753/DSA-CODE/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ashish9753/DSA-CODE/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/ashish9753/DSA-CODE/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/ashish9753/DSA-CODE/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
@@ -717,6 +720,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1914-cyclically-rotating-a-grid](https://github.com/ashish9753/DSA-CODE/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1937-maximum-number-of-points-with-cost](https://github.com/ashish9753/DSA-CODE/tree/main/1937-maximum-number-of-points-with-cost/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/ashish9753/DSA-CODE/tree/main/2643-row-with-maximum-ones/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/ashish9753/DSA-CODE/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
