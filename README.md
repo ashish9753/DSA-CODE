@@ -219,6 +219,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/ashish9753/DSA-CODE/tree/main/0189-rotate-array/) | Medium |
 | [0344-reverse-string](https://github.com/ashish9753/DSA-CODE/tree/main/0344-reverse-string/) | Easy |
 | [0392-is-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/0392-is-subsequence/) | Easy |
+| [0443-string-compression](https://github.com/ashish9753/DSA-CODE/tree/main/0443-string-compression/) | Medium |
 | [0455-assign-cookies](https://github.com/ashish9753/DSA-CODE/tree/main/0455-assign-cookies/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0647-palindromic-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/0647-palindromic-substrings/) | Medium |
@@ -264,6 +265,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/0392-is-subsequence/) | Easy |
 | [0402-remove-k-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/ashish9753/DSA-CODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0443-string-compression](https://github.com/ashish9753/DSA-CODE/tree/main/0443-string-compression/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0647-palindromic-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/0647-palindromic-substrings/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/ashish9753/DSA-CODE/tree/main/0678-valid-parenthesis-string/) | Medium |
