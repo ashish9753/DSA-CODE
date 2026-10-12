@@ -174,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashish9753/DSA-CODE/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1189-maximum-number-of-balloons](https://github.com/ashish9753/DSA-CODE/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1345-jump-game-iv](https://github.com/ashish9753/DSA-CODE/tree/main/1345-jump-game-iv/) | Hard |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ashish9753/DSA-CODE/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
@@ -281,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashish9753/DSA-CODE/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1189-maximum-number-of-balloons](https://github.com/ashish9753/DSA-CODE/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ashish9753/DSA-CODE/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1408-string-matching-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1408-string-matching-in-an-array/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ashish9753/DSA-CODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
@@ -803,6 +805,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0229-majority-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0229-majority-element-ii/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashish9753/DSA-CODE/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1189-maximum-number-of-balloons](https://github.com/ashish9753/DSA-CODE/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/ashish9753/DSA-CODE/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 ## Graph Theory
