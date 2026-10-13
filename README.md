@@ -302,6 +302,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [2678-number-of-senior-citizens](https://github.com/ashish9753/DSA-CODE/tree/main/2678-number-of-senior-citizens/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/ashish9753/DSA-CODE/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3110-score-of-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/3110-score-of-a-string/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ashish9753/DSA-CODE/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
@@ -331,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ashish9753/DSA-CODE/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1922-count-good-numbers](https://github.com/ashish9753/DSA-CODE/tree/main/1922-count-good-numbers/) | Medium |
+| [2864-maximum-odd-binary-number](https://github.com/ashish9753/DSA-CODE/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/ashish9753/DSA-CODE/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ashish9753/DSA-CODE/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/ashish9753/DSA-CODE/tree/main/3536-maximum-product-of-two-digits/) | Easy |
@@ -506,6 +508,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashish9753/DSA-CODE/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [2706-buy-two-chocolates](https://github.com/ashish9753/DSA-CODE/tree/main/2706-buy-two-chocolates/) | Easy |
+| [2864-maximum-odd-binary-number](https://github.com/ashish9753/DSA-CODE/tree/main/2864-maximum-odd-binary-number/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
