@@ -1,23 +1,29 @@
 class Solution {
-    static void helper(int[] arr, boolean[] check, List<Integer> temp, List<List<Integer>> res ){
-        if(temp.size() == arr.length){
-            res.add(new ArrayList<>(temp));
+    public void helper(int[] nums,int idx, boolean[] check, List<Integer> temp, List<List<Integer>> result){
+        if(temp.size() >= nums.length){
+            result.add(new ArrayList<>(temp));
+            return;
         }
-        for(int i=0; i<arr.length; i++){
-            if(check[i] != true){
+
+        for(int i = 0; i<nums.length; i++){
+            if(check[i] == false){
+                temp.add(nums[i]);
                 check[i] = true;
-                temp.add(arr[i]);
-                helper(arr, check, temp, res);
+                helper(nums, i+1, check, temp, result);
                 temp.remove(temp.size()-1);
                 check[i] = false;
             }
         }
     }
+
     public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>> result = new ArrayList<>();
+        int n = nums.length;
         List<Integer> temp = new ArrayList<>();
-        boolean[] check = new boolean[nums.length];
-        helper(nums, check, temp, result );
+        List<List<Integer>> result = new ArrayList<>();
+        boolean[] check = new boolean[n];
+
+        helper(nums, 0, check, temp, result);
+
         return result;
     }
 }
