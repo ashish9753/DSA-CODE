@@ -1,17 +1,17 @@
 class Solution {
     public int findLucky(int[] arr) {
-        HashMap<Integer, Integer> map = new HashMap<>();
+        int[] freq = new int[501];
 
-        for(int i: arr){
-            map.put(i, map.getOrDefault(i, 0) + 1);
+        for (int i : arr) {
+            freq[i]++;
         }
 
-        int lucky = -1;
-
-        for(int i: arr){
-            if(map.get(i) == i && i > lucky) lucky = i;
+        for (int i = 500; i >= 1; i--) {
+            if (freq[i] == i) {
+                return i;
+            }
         }
 
-        return lucky;
+        return -1;
     }
 }
