@@ -146,6 +146,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2965-find-missing-and-repeated-values](https://github.com/ashish9753/DSA-CODE/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ashish9753/DSA-CODE/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3151-special-array-i](https://github.com/ashish9753/DSA-CODE/tree/main/3151-special-array-i/) | Easy |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/ashish9753/DSA-CODE/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/ashish9753/DSA-CODE/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/ashish9753/DSA-CODE/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
