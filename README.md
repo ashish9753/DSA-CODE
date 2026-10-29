@@ -83,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0835-image-overlap](https://github.com/ashish9753/DSA-CODE/tree/main/0835-image-overlap/) | Medium |
 | [0860-lemonade-change](https://github.com/ashish9753/DSA-CODE/tree/main/0860-lemonade-change/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/ashish9753/DSA-CODE/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0896-monotonic-array](https://github.com/ashish9753/DSA-CODE/tree/main/0896-monotonic-array/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/ashish9753/DSA-CODE/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/ashish9753/DSA-CODE/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
