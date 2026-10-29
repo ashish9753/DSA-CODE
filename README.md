@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2109-adding-spaces-to-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2126-destroying-asteroids](https://github.com/ashish9753/DSA-CODE/tree/main/2126-destroying-asteroids/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/ashish9753/DSA-CODE/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2206-divide-array-into-equal-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/ashish9753/DSA-CODE/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
@@ -195,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ashish9753/DSA-CODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/ashish9753/DSA-CODE/tree/main/2570-merge-two-2d-arrays-by-summing-values/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ashish9753/DSA-CODE/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/ashish9753/DSA-CODE/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -435,6 +437,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/ashish9753/DSA-CODE/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/ashish9753/DSA-CODE/tree/main/0268-missing-number/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ashish9753/DSA-CODE/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/ashish9753/DSA-CODE/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ashish9753/DSA-CODE/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/ashish9753/DSA-CODE/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
@@ -844,6 +847,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1394-find-lucky-integer-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ashish9753/DSA-CODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ashish9753/DSA-CODE/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/ashish9753/DSA-CODE/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 ## Graph Theory
