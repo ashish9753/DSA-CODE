@@ -1,23 +1,27 @@
 class Solution {
-    public void helper(int[] arr, int target, int idx, List<List<Integer>> result, List<Integer> temp){
-
+    public void helper(int[] arr, int idx, int target, List<Integer> temp, List<List<Integer>> result ){
         if(target == 0){
             result.add(new ArrayList<>(temp));
             return;
         }
+
         if(target < 0 || idx >= arr.length) return;
 
         temp.add(arr[idx]);
-        helper(arr, target-arr[idx], idx, result, temp);
-        temp.remove(temp.size()-1);
-        helper(arr, target, idx+1, result, temp);
+
+        helper(arr, idx, target-arr[idx], temp, result);
+
+        temp.remove(temp.size() - 1);
+
+        helper(arr, idx + 1, target, temp, result);
 
     }
-    public List<List<Integer>> combinationSum(int[] candidates, int target) {
 
-        List<List<Integer>> result = new ArrayList<>();
+    public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<Integer> temp = new ArrayList<>();
-        helper(candidates, target,0, result, temp);
+        List<List<Integer>> result = new ArrayList<>();
+
+        helper(candidates, 0, target, temp, result);
 
         return result;
     }
