@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0064-minimum-path-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0064-minimum-path-sum/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ashish9753/DSA-CODE/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0078-subsets](https://github.com/ashish9753/DSA-CODE/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/ashish9753/DSA-CODE/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ashish9753/DSA-CODE/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0090-subsets-ii/) | Medium |
@@ -221,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0051-n-queens](https://github.com/ashish9753/DSA-CODE/tree/main/0051-n-queens/) | Hard |
 | [0077-combinations](https://github.com/ashish9753/DSA-CODE/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/ashish9753/DSA-CODE/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/ashish9753/DSA-CODE/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/ashish9753/DSA-CODE/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ashish9753/DSA-CODE/tree/main/0216-combination-sum-iii/) | Medium |
@@ -277,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0038-count-and-say](https://github.com/ashish9753/DSA-CODE/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/ashish9753/DSA-CODE/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/ashish9753/DSA-CODE/tree/main/0058-length-of-last-word/) | Easy |
+| [0079-word-search](https://github.com/ashish9753/DSA-CODE/tree/main/0079-word-search/) | Medium |
 | [0115-distinct-subsequences](https://github.com/ashish9753/DSA-CODE/tree/main/0115-distinct-subsequences/) | Hard |
 | [0125-valid-palindrome](https://github.com/ashish9753/DSA-CODE/tree/main/0125-valid-palindrome/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/ashish9753/DSA-CODE/tree/main/0131-palindrome-partitioning/) | Medium |
@@ -685,6 +688,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/ashish9753/DSA-CODE/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/ashish9753/DSA-CODE/tree/main/0099-recover-binary-search-tree/) | Medium |
@@ -761,6 +765,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0063-unique-paths-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0064-minimum-path-sum/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ashish9753/DSA-CODE/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0079-word-search](https://github.com/ashish9753/DSA-CODE/tree/main/0079-word-search/) | Medium |
 | [0130-surrounded-regions](https://github.com/ashish9753/DSA-CODE/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/ashish9753/DSA-CODE/tree/main/0200-number-of-islands/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
