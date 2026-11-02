@@ -115,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ashish9753/DSA-CODE/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ashish9753/DSA-CODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ashish9753/DSA-CODE/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/ashish9753/DSA-CODE/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ashish9753/DSA-CODE/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
@@ -195,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ashish9753/DSA-CODE/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1394-find-lucky-integer-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ashish9753/DSA-CODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/ashish9753/DSA-CODE/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ashish9753/DSA-CODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -356,6 +358,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0836-rectangle-overlap](https://github.com/ashish9753/DSA-CODE/tree/main/0836-rectangle-overlap/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/ashish9753/DSA-CODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ashish9753/DSA-CODE/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1922-count-good-numbers](https://github.com/ashish9753/DSA-CODE/tree/main/1922-count-good-numbers/) | Medium |
 | [2864-maximum-odd-binary-number](https://github.com/ashish9753/DSA-CODE/tree/main/2864-maximum-odd-binary-number/) | Easy |
@@ -856,6 +859,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1079-letter-tile-possibilities](https://github.com/ashish9753/DSA-CODE/tree/main/1079-letter-tile-possibilities/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/ashish9753/DSA-CODE/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ashish9753/DSA-CODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
