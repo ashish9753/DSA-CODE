@@ -120,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/ashish9753/DSA-CODE/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/ashish9753/DSA-CODE/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/ashish9753/DSA-CODE/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ashish9753/DSA-CODE/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -327,6 +328,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1408-string-matching-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/1408-string-matching-in-an-array/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ashish9753/DSA-CODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1544-make-the-string-great](https://github.com/ashish9753/DSA-CODE/tree/main/1544-make-the-string-great/) | Easy |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/ashish9753/DSA-CODE/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1598-crawler-log-folder](https://github.com/ashish9753/DSA-CODE/tree/main/1598-crawler-log-folder/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ashish9753/DSA-CODE/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
@@ -428,6 +430,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ashish9753/DSA-CODE/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1340-jump-game-v](https://github.com/ashish9753/DSA-CODE/tree/main/1340-jump-game-v/) | Hard |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ashish9753/DSA-CODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/ashish9753/DSA-CODE/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
 | [1937-maximum-number-of-points-with-cost](https://github.com/ashish9753/DSA-CODE/tree/main/1937-maximum-number-of-points-with-cost/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ashish9753/DSA-CODE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -550,6 +553,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0881-boats-to-save-people](https://github.com/ashish9753/DSA-CODE/tree/main/0881-boats-to-save-people/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ashish9753/DSA-CODE/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ashish9753/DSA-CODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/ashish9753/DSA-CODE/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/ashish9753/DSA-CODE/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/ashish9753/DSA-CODE/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/ashish9753/DSA-CODE/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
