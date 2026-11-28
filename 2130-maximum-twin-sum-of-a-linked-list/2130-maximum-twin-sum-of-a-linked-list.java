@@ -9,13 +9,11 @@
  * }
  */
 class Solution {
-    public int n = 0;
     public ListNode reverse(ListNode head) {
         ListNode curr = head;
         ListNode prev = null;
 
         while (curr != null) {
-            n++;
             ListNode next = curr.next;
 
             curr.next = prev;
@@ -28,29 +26,22 @@ class Solution {
 
     public int pairSum(ListNode head) {
 
-        ListNode dummy = new ListNode(0);
-        ListNode curr = head;
-        ListNode tail = dummy;
+        ListNode slow = head;
+        ListNode fast = head;
 
-        while (curr != null) {
-
-            ListNode newNode = new ListNode(curr.val);
-
-            tail.next = newNode;
-            tail = newNode;
-
-            curr = curr.next;
+        while(fast.next != null && fast.next.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        dummy = dummy.next;
-        dummy = reverse(dummy);
+
+        slow.next = reverse(slow.next);
 
         int max = Integer.MIN_VALUE;
         ListNode p1 = head;
-        ListNode p2 = dummy;
+        ListNode p2 = slow.next;
 
-        for(int i = 0; i<n/2; i++){
+        while(p2 != null){
             max = Math.max(max, p1.val+p2.val);
-
             p1 = p1.next;
             p2 = p2.next;
         }
