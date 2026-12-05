@@ -1,33 +1,29 @@
 class Solution {
     public String resultingString(String s) {
-        Stack<Character> st = new Stack<>();
+        StringBuilder sb = new StringBuilder();
 
         for(char c: s.toCharArray()){
-            if(st.isEmpty()){
-                st.push(c);
+            if(sb.length() == 0){
+                sb.append(c);
             }
             else{
-                int last = st.peek() - 'a';
+                int n = sb.length();
+                int last = sb.charAt(n-1) - 'a';
                 int curr = c - 'a';
 
                 int diff = Math.abs(last - curr);
 
 
                 if(diff == 1 || diff == 25){
-                    st.pop();
+                    sb.deleteCharAt(n-1);
                 }
                 else{
-                    st.push(c);
+                    sb.append(c);
                 }
             }
         }
 
-        StringBuilder sb = new StringBuilder();
 
-        while(!st.isEmpty()){
-            sb.append(st.pop());
-        }
-
-        return sb.reverse().toString();
+        return sb.toString();
     }
 }
