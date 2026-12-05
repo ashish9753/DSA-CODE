@@ -14,33 +14,24 @@ class Solution {
 
         HashSet<Integer> nums = new HashSet<>();
 
-        for (int i = 0; i < num.length; i++) {
-            nums.add(num[i]);
+        for (int x: num) {
+            nums.add(x);
         }
 
-        while (head != null && nums.contains(head.val)) {
-            head = head.next;
-        }
+        ListNode dummy = new ListNode(-1);
+        dummy.next = head;
 
-        ListNode temp = head;
-        ListNode temp1 = head;
+        ListNode temp = dummy;
 
-        while (temp1 != null) {
-
-            ListNode nextNode = temp1.next;
-
-            if (!nums.contains(temp1.val)) {
-                temp.next = temp1;
+        while(temp.next != null){
+            if(nums.contains(temp.next.val)){
+                temp.next = temp.next.next;
+            }
+            else{
                 temp = temp.next;
             }
-
-            temp1 = nextNode;
         }
 
-        if (temp != null) {
-            temp.next = null;
-        }
-
-        return head;
+        return dummy.next;
     }
 }
