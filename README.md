@@ -163,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ashish9753/DSA-CODE/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3151-special-array-i](https://github.com/ashish9753/DSA-CODE/tree/main/3151-special-array-i/) | Easy |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/ashish9753/DSA-CODE/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/ashish9753/DSA-CODE/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/ashish9753/DSA-CODE/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/ashish9753/DSA-CODE/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | [3660-jump-game-ix](https://github.com/ashish9753/DSA-CODE/tree/main/3660-jump-game-ix/) | Medium |
@@ -223,6 +224,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ashish9753/DSA-CODE/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ashish9753/DSA-CODE/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/ashish9753/DSA-CODE/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/ashish9753/DSA-CODE/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ashish9753/DSA-CODE/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/ashish9753/DSA-CODE/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/ashish9753/DSA-CODE/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -860,6 +862,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2181-merge-nodes-in-between-zeros](https://github.com/ashish9753/DSA-CODE/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/ashish9753/DSA-CODE/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
