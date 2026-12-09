@@ -14,19 +14,24 @@
  * }
  */
 class Solution {
-    static void helper(TreeNode node, List<Integer> list){
-        if(node == null) return;
-        if(node.left == null && node.right == null){
-            list.add(node.val);
-        }
-        helper(node.left, list);
-        helper(node.right, list);
+    public void helper(TreeNode root, List<Integer> result){
+        if(root == null) return;
+
+        if(root.left == null && root.right == null) result.add(root.val);
+
+        helper(root.left, result);
+        helper(root.right, result);
     }
+    
     public boolean leafSimilar(TreeNode root1, TreeNode root2) {
-        List<Integer> list1 = new ArrayList<>();
-        List<Integer> list2 = new ArrayList<>();
-        helper(root1, list1);
-        helper(root2, list2);
-        return list1.equals(list2);
+        List<Integer> result = new ArrayList<>();
+        List<Integer> result1 = new ArrayList<>();
+
+        helper(root1, result);
+        helper(root2, result1);
+
+        if(result.size() != result1.size()) return false;
+
+        return result.equals(result1);
     }
 }
