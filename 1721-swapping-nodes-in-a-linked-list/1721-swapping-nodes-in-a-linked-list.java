@@ -29,18 +29,12 @@ class Solution {
             last--;
         }
 
-
-
         ListNode firstptr = head;
-
-
 
         while( k > 1){
             firstptr = firstptr.next;
             k--;
         }
-
-
 
         int t = lastptr.val;
         lastptr.val = firstptr.val;
