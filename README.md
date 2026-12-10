@@ -386,6 +386,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0367-valid-perfect-square](https://github.com/ashish9753/DSA-CODE/tree/main/0367-valid-perfect-square/) | Easy |
 | [0396-rotate-function](https://github.com/ashish9753/DSA-CODE/tree/main/0396-rotate-function/) | Medium |
 | [0441-arranging-coins](https://github.com/ashish9753/DSA-CODE/tree/main/0441-arranging-coins/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ashish9753/DSA-CODE/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0509-fibonacci-number](https://github.com/ashish9753/DSA-CODE/tree/main/0509-fibonacci-number/) | Easy |
 | [0788-rotated-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0788-rotated-digits/) | Medium |
@@ -513,6 +514,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0150-evaluate-reverse-polish-notation](https://github.com/ashish9753/DSA-CODE/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/ashish9753/DSA-CODE/tree/main/0155-min-stack/) | Medium |
 | [0402-remove-k-digits](https://github.com/ashish9753/DSA-CODE/tree/main/0402-remove-k-digits/) | Medium |
+| [0445-add-two-numbers-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/ashish9753/DSA-CODE/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
@@ -882,6 +884,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0138-copy-list-with-random-pointer](https://github.com/ashish9753/DSA-CODE/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/ashish9753/DSA-CODE/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/ashish9753/DSA-CODE/tree/main/0143-reorder-list/) | Medium |
+| [0445-add-two-numbers-ii](https://github.com/ashish9753/DSA-CODE/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1669-merge-in-between-linked-lists](https://github.com/ashish9753/DSA-CODE/tree/main/1669-merge-in-between-linked-lists/) | Medium |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ashish9753/DSA-CODE/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
