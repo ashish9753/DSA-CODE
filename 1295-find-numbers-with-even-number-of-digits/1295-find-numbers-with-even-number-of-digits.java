@@ -3,12 +3,12 @@ class Solution {
         int count = 0;
         int n = nums.length;
 
-        for(int i = 0; i<n; i++){
-            String temp = "" + nums[i];
-
-            int size = temp.length();
-
-            if(size % 2 == 0) count++;
+        for(int num: nums){
+            if ((num >= 10 && num <= 99) ||
+                (num >= 1000 && num <= 9999) ||
+                (num >= 100000 && num <= 999999)) {
+                count++;
+            }
         }
 
         return count;
