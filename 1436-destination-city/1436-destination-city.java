@@ -1,26 +1,18 @@
 class Solution {
     public String destCity(List<List<String>> paths) {
-        String dest = paths.get(0).get(0);
-
-        HashMap<String, String> map = new HashMap<>();
         HashSet<String> set = new HashSet<>();
+        int n = paths.size();
 
-        for(int i = 0; i<paths.size(); i++){
-            map.put(paths.get(i).get(0), paths.get(i).get(1));
+        for(int i= 0; i<n; i++){
+            set.add(paths.get(i).get(0));
         }
 
-        for(int i = 0; i<paths.size(); i++){
-            if(!set.contains(dest)){
-                set.add(dest);
-                if(map.get(dest) != null){
-                    dest = map.get(dest);
-                }
-            }
-            else{
-                break;
+        for(int i = 0; i<n; i++){
+            if(!set.contains(paths.get(i).get(1))){
+                return paths.get(i).get(1);
             }
         }
 
-        return dest;
+        return "";
     }
 }
