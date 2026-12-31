@@ -291,6 +291,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0977-squares-of-a-sorted-array](https://github.com/ashish9753/DSA-CODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ashish9753/DSA-CODE/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/ashish9753/DSA-CODE/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1861-rotating-the-box](https://github.com/ashish9753/DSA-CODE/tree/main/1861-rotating-the-box/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ashish9753/DSA-CODE/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
@@ -359,6 +360,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ashish9753/DSA-CODE/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ashish9753/DSA-CODE/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/ashish9753/DSA-CODE/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ashish9753/DSA-CODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
