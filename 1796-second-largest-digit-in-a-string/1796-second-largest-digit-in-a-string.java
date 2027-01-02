@@ -1,19 +1,21 @@
 class Solution {
     public int secondHighest(String s) {
+        int secLargest = -1;
         int largest = -1;
-        int secondLargest = largest;
+
         for(int i = 0; i<s.length(); i++){
-            if(Character.isDigit(s.charAt(i))){
-                int num = s.charAt(i) - '0';
-                if(num > largest){
-                    secondLargest = largest;
-                    largest = num;
-                }
-                else if(num < largest && num > secondLargest){
-                    secondLargest = num;
-                }
+            char c = s.charAt(i);
+
+            if(Character.isDigit(c) && (c-'0') > largest){
+                secLargest = largest;
+                largest = c - '0';
+            }
+
+            else if(Character.isDigit(c) && (c - '0') < largest && (c- '0') > secLargest){
+                secLargest = c - '0';
             }
         }
-        return secondLargest;
+
+        return secLargest;
     }
 }
