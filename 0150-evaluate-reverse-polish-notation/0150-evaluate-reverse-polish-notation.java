@@ -2,44 +2,42 @@ class Solution {
     public int evalRPN(String[] tokens) {
         Stack<Integer> st = new Stack<>();
 
-        int n = tokens.length;
+        for(int i = 0; i<tokens.length; i++){
+            
+            if(tokens[i].equals("+")){
+                int b = st.pop();
+                int a = st.pop();
 
-        for(int i = 0; i<n; i++){
+                st.push(a + b);
+            }
 
-            if(!tokens[i].equals("+") && !tokens[i].equals("-") && !tokens[i].equals("*") && !tokens[i].equals("/")){
-                int num = Integer.parseInt(tokens[i]);
-                
-                st.push(num);
+            else if(tokens[i].equals("-")){
+                int b = st.pop();
+                int a = st.pop();
+
+                st.push(a - b);
+            }
+
+            else if(tokens[i].equals("*")){
+                int b = st.pop();
+                int a = st.pop();
+
+                st.push(a * b);
+            }
+
+            else if(tokens[i].equals("/")){
+                int b = st.pop();
+                int a = st.pop();
+
+                st.push(a / b);
             }
 
             else{
-                if(tokens[i].equals("+")){
-                    int top1 = st.pop();
-                    int top2 = st.pop();
-                    st.push(top1 + top2);
-                }
-
-                else if(tokens[i].equals("-")){
-                    int top1 = st.pop();
-                    int top2 = st.pop();
-                    st.push(top2 - top1);
-                }
-
-                else if(tokens[i].equals("*")){
-                    int top1 = st.pop();
-                    int top2 = st.pop();
-                    st.push(top1 * top2);
-                }
-
-                else{
-                    int top1 = st.pop();
-                    int top2 = st.pop();
-                    st.push(top2 / top1);
-                }
+                int a = Integer.parseInt(tokens[i]);
+                st.push(a);
             }
-            
         }
 
-        return st.peek();
+        return st.pop();
     }
 }
