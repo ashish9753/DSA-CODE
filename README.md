@@ -224,6 +224,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/ashish9753/DSA-CODE/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ashish9753/DSA-CODE/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ashish9753/DSA-CODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ashish9753/DSA-CODE/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/ashish9753/DSA-CODE/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
@@ -365,6 +366,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/ashish9753/DSA-CODE/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/ashish9753/DSA-CODE/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/ashish9753/DSA-CODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/ashish9753/DSA-CODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1813-sentence-similarity-iii](https://github.com/ashish9753/DSA-CODE/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1871-jump-game-vii](https://github.com/ashish9753/DSA-CODE/tree/main/1871-jump-game-vii/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashish9753/DSA-CODE/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
