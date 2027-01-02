@@ -97,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0929-unique-email-addresses](https://github.com/ashish9753/DSA-CODE/tree/main/0929-unique-email-addresses/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/ashish9753/DSA-CODE/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [0946-validate-stack-sequences](https://github.com/ashish9753/DSA-CODE/tree/main/0946-validate-stack-sequences/) | Medium |
 | [0948-bag-of-tokens](https://github.com/ashish9753/DSA-CODE/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/ashish9753/DSA-CODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/ashish9753/DSA-CODE/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -546,6 +547,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0844-backspace-string-compare](https://github.com/ashish9753/DSA-CODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/ashish9753/DSA-CODE/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ashish9753/DSA-CODE/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [0946-validate-stack-sequences](https://github.com/ashish9753/DSA-CODE/tree/main/0946-validate-stack-sequences/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ashish9753/DSA-CODE/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashish9753/DSA-CODE/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ashish9753/DSA-CODE/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
@@ -574,6 +576,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0682-baseball-game](https://github.com/ashish9753/DSA-CODE/tree/main/0682-baseball-game/) | Easy |
 | [0735-asteroid-collision](https://github.com/ashish9753/DSA-CODE/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/ashish9753/DSA-CODE/tree/main/0844-backspace-string-compare/) | Easy |
+| [0946-validate-stack-sequences](https://github.com/ashish9753/DSA-CODE/tree/main/0946-validate-stack-sequences/) | Medium |
 | [1914-cyclically-rotating-a-grid](https://github.com/ashish9753/DSA-CODE/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/ashish9753/DSA-CODE/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/ashish9753/DSA-CODE/tree/main/1929-concatenation-of-array/) | Easy |
